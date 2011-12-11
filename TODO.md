@@ -6,3 +6,6 @@
   * coding style
   * documentation
   * replace eggtrayicon with gtk_status_icon.
+
+* Review
+  * check http://calno.com/gcin2hime.diff and make sure we did not break anything
