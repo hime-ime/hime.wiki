@@ -5,4 +5,4 @@
 * Development
   * coding style
   * documentation
-
+  * replace eggtrayicon with gtk_status_icon.
