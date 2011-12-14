@@ -7,4 +7,4 @@
  * 要怎麼看到 v0.9 有趣的 timestamp？
    * git clone and use "git show v0.9" to see the tag Date:
    * "Date:   Tue Dec 13 14:15:16 2011 +0800", aka 2011/12/13 14:15:16
-   * the timestamp could also be seen in the official tarball, hime-0.9.tar.xz
+   * the timestamp could also be seen in the official tarball, [hime-0.9.tar.xz](https://github.com/downloads/caleb-/hime/hime-0.9.tar.xz)
