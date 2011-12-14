@@ -1,0 +1,2 @@
+ * How is "Hime" pronounced?
+  * The Japanese word Hime, meaning "princess", is pronounced like this: pronounce Hi like the English word "he", then pronounce me like the English word "may" or the "Me" in "Merry Christmas".
