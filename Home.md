@@ -1,7 +1,7 @@
  * 歡迎使用中文、英文、日文寫 wiki
   * Please use Chinese, English, or Japanese to write wiki
  * 本 wiki 使用授權：Creative Commons 姓名標示 3.0 Unported (CC BY 3.0)
-  * [License of this wiki](https://github.com/caleb-/hime/wiki/License-of-hime-wiki)
+  * [License of this wiki](https://github.com/caleb-/hime/wiki/License-of-hime-wiki): Creative Commons Attribution 3.0 Unported (CC BY 3.0)
  * 常見問題與回答
   * [FAQ](https://github.com/caleb-/hime/wiki/FAQ)
  * wiki 所有頁面一覽
