@@ -4,5 +4,7 @@
   * [License of this wiki](https://github.com/caleb-/hime/wiki/License-of-hime-wiki): Creative Commons Attribution 3.0 Unported (CC BY 3.0)
  * 常見問題與回答
   * [FAQ](https://github.com/caleb-/hime/wiki/FAQ)
+ * 待辦事項
+  * [TODO](https://github.com/caleb-/hime/wiki/TODO)
  * wiki 所有頁面一覽
   * [wiki page list](https://github.com/caleb-/hime/wiki/_pages)
