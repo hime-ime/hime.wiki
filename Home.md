@@ -4,6 +4,7 @@
   * [License of this wiki](https://github.com/caleb-/hime/wiki/License-of-hime-wiki): Creative Commons Attribution 3.0 Unported (CC BY 3.0)
  * 常見問題與回答
   * [FAQ](https://github.com/caleb-/hime/wiki/FAQ)
+  * [各大發行版安裝包及編譯系統](https://github.com/caleb-/hime/wiki/prebuilds-and-auto-build-scripts-of-distros) (Installing on various distributions)
  * 待辦事項
   * [TODO](https://github.com/caleb-/hime/wiki/TODO)
  * wiki 所有頁面一覽
