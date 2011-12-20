@@ -2,8 +2,8 @@
    * Hime 在日語中是「姬」，公主的意思，發音為「ひめ」。中文沒有對應的音，英文發音看底下。
    * How is "Hime" pronounced?
    * The Japanese word Hime, meaning "princess", is pronounced like this: pronounce Hi like the English word "he", then pronounce me like the English word "may" or the "Me" in "Merry Christmas".
- * 怎麼打包成 deb？
-   * [How to build deb](https://github.com/caleb-/hime/wiki/How-to-build-deb)
+ * 要怎麼安裝或編譯？
+   * [各大發行版安裝包及編譯系統](https://github.com/caleb-/hime/wiki/prebuilds-and-auto-build-scripts-of-distros) (Installing on various distributions)
  * 要怎麼看到 v0.9 有趣的 timestamp？
    * git clone and use "git show v0.9" to see the tag Date:
    * "Date:   Tue Dec 13 14:15:16 2011 +0800", aka 2011/12/13 14:15:16
