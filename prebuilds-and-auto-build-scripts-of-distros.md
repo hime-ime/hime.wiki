@@ -11,4 +11,4 @@
   * deb http://debian.luna.com.tw/oneiric ./
  * Ubuntu, apt, thanks to [Rex Tsai](https://launchpad.net/~chihchun)
   * https://code.launchpad.net/~hime-team/+archive/hime
- * Note that you can also make your own deb easily with hime built-in script, [gen-deb](https://github.com/caleb-/hime/wiki/How-to-build-deb).
+ * Make your own deb easily, only one step: [gen-deb](https://github.com/caleb-/hime/wiki/How-to-build-deb).
