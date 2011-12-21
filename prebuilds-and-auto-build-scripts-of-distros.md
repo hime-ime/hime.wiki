@@ -9,6 +9,6 @@
   * deb http://debian.luna.com.tw/wheezy ./
   * deb http://debian.luna.com.tw/ubuntu ./
   * deb http://debian.luna.com.tw/oneiric ./
-  * Note that you can also make your own deb easily with hime built-in script, [gen-deb](https://github.com/caleb-/hime/wiki/How-to-build-deb).
  * Ubuntu, apt, thanks to [Rex Tsai](https://launchpad.net/~chihchun)
   * https://code.launchpad.net/~hime-team/+archive/hime
+ * Note that you can also make your own deb easily with hime built-in script, [gen-deb](https://github.com/caleb-/hime/wiki/How-to-build-deb).
