@@ -10,5 +10,6 @@
   * deb http://debian.luna.com.tw/ubuntu ./
   * deb http://debian.luna.com.tw/oneiric ./
  * Ubuntu, apt, thanks to [Rex Tsai](https://launchpad.net/~chihchun)
+  * deb http://ppa.launchpad.net/hime-team/hime/ubuntu oneiric main
   * https://code.launchpad.net/~hime-team/+archive/hime
  * Make your own deb easily, only one step: [gen-deb](https://github.com/caleb-/hime/wiki/How-to-build-deb).
