@@ -1,3 +1,5 @@
+歡迎加入改進HIME wiki的行列！
+
  * 敬請使用中文、英文、日文寫 wiki
   * Please use Chinese, English, or Japanese to write wiki
  * 本 wiki 使用授權：Creative Commons 姓名標示 3.0 Unported (CC BY 3.0)
