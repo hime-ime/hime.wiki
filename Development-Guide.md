@@ -1,4 +1,13 @@
+ * Obtain Source
+ * Developer's Guide (Documents)
+ * Setup a Development Environment
+ * How to Test HIME
+ * Debug
+   * Debug Message
+   * Log File
+   * Debugging with GDB
  * Recommended Coding Conventions
+ * Contribute Patch or Other Materials
  * Git
    * Cheatsheets
      * http://zrusin.blogspot.com/2007/09/git-cheat-sheet.html
