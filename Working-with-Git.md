@@ -1,4 +1,4 @@
- * Basic
+ * Tutorial
    * [Basic Usage](https://github.com/bricoleurs/bricolage/wiki/Working-with-Git)
  * Cheatsheets
    * http://zrusin.blogspot.com/2007/09/git-cheat-sheet.html
