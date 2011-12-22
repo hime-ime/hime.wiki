@@ -9,7 +9,9 @@
   * deb http://debian.luna.com.tw/wheezy ./
   * deb http://debian.luna.com.tw/ubuntu ./
   * deb http://debian.luna.com.tw/oneiric ./
- * Ubuntu, apt, thanks to [Rex Tsai](https://launchpad.net/~chihchun)
+ * Ubuntu [daily build ppa] (https://code.launchpad.net/~hime-team/+archive/hime), thanks to [Rex Tsai](https://launchpad.net/~chihchun)
+  * apt-add-repository ppa:hime-team/hime
+  * deb http://ppa.launchpad.net/hime-team/hime/ubuntu precise main
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu oneiric main
-  * https://code.launchpad.net/~hime-team/+archive/hime
+  * deb http://ppa.launchpad.net/hime-team/hime/ubuntu natty main
  * Make your own deb easily, only one step: [gen-deb](https://github.com/caleb-/hime/wiki/How-to-build-deb).
