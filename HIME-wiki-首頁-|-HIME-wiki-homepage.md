@@ -1,7 +1,7 @@
  * 歡迎加入改進HIME wiki的行列！
-
- * 敬請使用中文、英文、日文寫 wiki
-  * Please use Chinese, English, or Japanese to write wiki
+  * Welcome to participate in improving HIME wiki!
+ * 敬請使用中文、英文、日文撰寫 wiki 頁面。
+  * Please use Chinese, English, or Japanese to write wiki pages.
  * 本 wiki 使用授權：Creative Commons 姓名標示 3.0 Unported (CC BY 3.0)
   * [License of this wiki](https://github.com/caleb-/hime/wiki/License-of-hime-wiki): Creative Commons Attribution 3.0 Unported (CC BY 3.0)
  * 常見問題與回答
