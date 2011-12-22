@@ -5,6 +5,7 @@
  * Setup a Development Environment
    * Requirements
  * How to Test HIME
+   * Invoke Second HIME Instance for Testing Purpose
  * Debug
    * Debug Message
    * Log File
