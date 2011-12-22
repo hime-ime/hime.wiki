@@ -1,4 +1,4 @@
-歡迎加入改進HIME wiki的行列！
+ * 歡迎加入改進HIME wiki的行列！
 
  * 敬請使用中文、英文、日文寫 wiki
   * Please use Chinese, English, or Japanese to write wiki
