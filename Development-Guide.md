@@ -1,6 +1,9 @@
+ 1. Development Policy (or Spirit)
+   * [KISS](http://en.wikipedia.org/wiki/KISS_principle)
  * Obtain Source
  * Developer's Guide (Documents)
  * Setup a Development Environment
+   * Requirements
  * How to Test HIME
  * Debug
    * Debug Message
@@ -8,6 +11,8 @@
    * Debugging with GDB
  * Recommended Coding Conventions
  * Contribute Patch or Other Materials
+   * Fork HIME and Send Pull Request
+   * [How to send patch to hime](How-to-send-patch-to-hime)
  * Git
    * Cheatsheets
      * http://zrusin.blogspot.com/2007/09/git-cheat-sheet.html
