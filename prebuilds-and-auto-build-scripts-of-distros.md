@@ -15,4 +15,4 @@
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu oneiric main
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu natty main
  * Make your own deb easily, only one step: [gen-deb](https://github.com/caleb-/hime/wiki/How-to-build-deb).
- * Make your own deb easily, only one step: Just execute "./distro/fedora/gen-rpm"
+ * Make your own rpm easily, only one step: Just execute "./distro/fedora/gen-rpm"
