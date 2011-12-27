@@ -7,7 +7,7 @@
  * 常見問題與回答
   * [FAQ](https://github.com/caleb-/hime/wiki/FAQ)
   * [各大發行版安裝包及編譯系統](https://github.com/caleb-/hime/wiki/prebuilds-and-auto-build-scripts-of-distros) (Installing on various distributions)
-  * [HIME 開發指南](Development-Guide) (Development Guide)
+  * [HIME 開發指南](https://github.com/caleb-/hime/wiki/Development-Guide) (Development Guide)
   * [提供 icon 請選擇想使用的 license](https://github.com/caleb-/hime/wiki/License-of-hime-icon) (Please choose license used in your icon)
  * 待辦事項
   * [TODO](https://github.com/caleb-/hime/wiki/TODO)
