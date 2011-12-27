@@ -1,8 +1,10 @@
+!tested on fedora16
+
 Prerequisite:
 
     # yum groupinstall "Development Tools"
     # yum install rpm-build rpmdevtools gtk2-devel libXtst-devel
-    # _(optional)_ yum install libchewing-devel gtk3-devel qt-devel anthy-devel
+    # (optional) yum install libchewing-devel gtk3-devel qt-devel anthy-devel
     $ rpmdev-setuptree
 
 Build:
@@ -11,7 +13,7 @@ Build:
     $ cd hime/
     $ ./distro/fedora/gen-rpm
 
-RPM files located at ~/rpmbuild/{,S}RPMS
+RPM files located at `~/rpmbuild/{,S}RPMS`
 
 Install:
 
