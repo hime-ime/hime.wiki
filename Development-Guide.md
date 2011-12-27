@@ -5,7 +5,14 @@
    * [Download tarball](https://github.com/caleb-/hime/downloads)
  * Developer's Guide (Documents)
  * Setup a Development Environment
-   * Requirements
+   * GTK+ 2.x (recommends, you may also use GTK+ 3.x only)
+   * libXtst
+   * pkg-config
+   * GTK+ 3.x (optional), If you want to use GTK+ 3.x as basic UI toolkit, GTK+ 2.x will be optional.
+   * Qt 3.x (optional), note that you *NEED* a immodule patched Qt 3.x.
+   * Qt 4.x (optional)
+   * anthy (optional)
+   * libchewing (optional)
  * How to Test HIME
    * Invoke Second HIME Instance for Testing Purpose
  * Debug
