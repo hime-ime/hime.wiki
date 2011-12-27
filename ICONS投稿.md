@@ -3,5 +3,5 @@
 
 ***
 
-![HIME+維基娘 by petercommand fdl 2.1](http://dl.dropbox.com/u/15321312/hime-2.png)
-HIME+維基娘 by petercommand fdl 2.1
+![HIME+維基娘 by petercommand fdl 1.2](http://dl.dropbox.com/u/15321312/hime-2.png)
+HIME+維基娘 by petercommand fdl 1.2
