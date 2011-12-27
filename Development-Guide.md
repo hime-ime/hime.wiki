@@ -16,7 +16,7 @@
  * How to Test HIME
    * Invoke Second HIME Instance for Testing Purpose
  * Debug
-   * [Running hime without installing](https://github.com/caleb-/hime/blob/master/distro/dev-tools/scripts/test-hime): Just "./configure ; make ; distro/dev-tools/scripts/test-hime"
+   * [Run hime without installing](https://github.com/caleb-/hime/blob/master/distro/dev-tools/scripts/test-hime): Just "./configure ; make ; distro/dev-tools/scripts/test-hime"
    * Debug Message
    * Log File
    * Debugging with GDB
