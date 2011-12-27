@@ -1,6 +1,8 @@
  1. Development Policy (or Spirit)
    * [KISS](http://en.wikipedia.org/wiki/KISS_principle)
  * Obtain Source
+   * git clone https://github.com/caleb-/hime.git
+   * [Download tarball](https://github.com/caleb-/hime/downloads)
  * Developer's Guide (Documents)
  * Setup a Development Environment
    * Requirements
