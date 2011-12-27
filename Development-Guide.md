@@ -8,7 +8,7 @@
    * GTK+ 2.x (recommends, you may also use GTK+ 3.x only)
    * libXtst
    * pkg-config
-   * GTK+ 3.x (optional), If you want to use GTK+ 3.x as default UI toolkit, GTK+ 2.x will be optional.
+   * GTK+ 3.x (optional), If you want GTK+ 3.x to be default UI toolkit, GTK+ 2.x will be optional.
    * Qt 3.x (optional), note that you *NEED* a immodule patched Qt 3.x.
    * Qt 4.x (optional)
    * anthy (optional)
