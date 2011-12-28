@@ -6,7 +6,3 @@
  * caleb- 無知的疑問:
   * gtab 沒有儲存 %ename ? <- gtab 的 spec?
   * gtab 有分 %cname / %prompt 存嗎？轉出來一律是 %prompt <- gtab 的 spec?
-
- * 尚未測試:
-  * 所有用 gtab2cin 轉出來的 .cin 都應該要能立刻用 cin2gtab 轉成可用的 gtab
-  * 話說 gcin2tab 能轉成 gtab, 不代表該 gtab 一定能讓 gcin 吃…
