@@ -11,5 +11,7 @@
   * [提供 icon 請選擇想使用的 license](https://github.com/caleb-/hime/wiki/License-of-hime-icon) (Please choose license used in your icon)
  * 待辦事項
   * [TODO](https://github.com/caleb-/hime/wiki/TODO)
+ * 詞語沒在詞庫中？
+  * [推荐常用詞語到詞庫中](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW#gid=1)
  * wiki 所有頁面一覽
   * [wiki page list](https://github.com/caleb-/hime/wiki/_pages)
