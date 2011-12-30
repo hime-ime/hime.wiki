@@ -6,6 +6,8 @@
   * deb http://debian.luna.com.tw/wheezy ./
   * deb http://debian.luna.com.tw/ubuntu ./
   * deb http://debian.luna.com.tw/oneiric ./
+ * Exherbo [Unofficial]
+  * cave resolve -x hime
  * Ubuntu [daily build ppa] (https://code.launchpad.net/~hime-team/+archive/hime), thanks to [Rex Tsai](https://launchpad.net/~chihchun)
   * apt-add-repository ppa:hime-team/hime
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu precise main
