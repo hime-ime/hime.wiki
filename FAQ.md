@@ -9,4 +9,4 @@
    * "Date:   Tue Dec 13 14:15:16 2011 +0800", aka 2011/12/13 14:15:16
    * the timestamp could also be seen in the official tarball, [hime-0.9.tar.xz](https://github.com/downloads/caleb-/hime/hime-0.9.tar.xz)
  * 為什麼（詞音的）詞庫不會隨著HIME更新？
-   * 請見issue #136
+   * 請見[issue #136](https://github.com/caleb-/hime/issues/136)。
