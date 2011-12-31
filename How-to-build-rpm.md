@@ -23,4 +23,4 @@ Install:
 
 if /usr/share/hime/table/pin-juyin.xlt conflict
 
-    # rpm --replacefiles -ivh hime-*.rpm
+    # rpm --force --replacepkgs -Uvh hime-*.rpm
