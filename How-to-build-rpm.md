@@ -21,6 +21,6 @@ Install:
     # rpm -ivh hime-*.rpm
     $ imsettings-switch hime
 
-if /usr/share/hime/table/pin-juyin.xlt conflict
+when conflict
 
     # rpm --force --replacepkgs -Uvh hime-*.rpm
