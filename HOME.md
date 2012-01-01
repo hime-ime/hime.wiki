@@ -12,6 +12,6 @@
  * 待辦事項
   * [TODO](https://github.com/caleb-/hime/wiki/TODO)
  * 常用的詞語沒在詞庫中？字詞的輸入按鍵組合有誤？
-  * [推荐常用詞語到內建詞庫](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW#gid=0)
+  * [HIME / GCIN詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW#gid=0)
  * wiki 所有頁面一覽
   * [wiki page list](https://github.com/caleb-/hime/wiki/_pages)
