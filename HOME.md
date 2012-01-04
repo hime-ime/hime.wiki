@@ -15,3 +15,8 @@
   * [HIME / GCIN詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW#gid=0)
  * wiki 所有頁面一覽
   * [wiki page list](https://github.com/caleb-/hime/wiki/_pages)
+
+ * 參考資源
+  * [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
+  * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html)
+  * [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html)
