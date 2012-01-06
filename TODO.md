@@ -10,5 +10,5 @@
   * replace eggtrayicon with gtk_status_icon.
 
 * Misc
-  * Merge README and README.html
+  * 提供使用手冊
   * Review Tsin database (檢查詞庫是否有 錯字/錯音/錯詞/罕用詞)
