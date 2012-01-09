@@ -4,6 +4,7 @@
    * git clone https://github.com/caleb-/hime.git
    * [Download tarball](https://github.com/caleb-/hime/downloads)
  * Developer's Guide (Documents)
+   * [Submit pull request for only latest commit](http://stackoverflow.com/questions/5256021/submitting-github-pull-request-for-only-latest-commit)
  * Setup a Development Environment
    * GTK+ 2.x (recommends, you may also use GTK+ 3.x only)
    * libXtst
