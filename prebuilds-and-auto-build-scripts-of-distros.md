@@ -1,11 +1,9 @@
  * Gentoo, ebuild, thanks to [scsi](https://github.com/scsi) and [paar](https://github.com/paar)
   * https://github.com/microcai/gentoo-zh/tree/master/app-i18n/hime
   * Manual: http://code.google.com/p/gentoo-taiwan/wiki/GentooZhOverlay
- * Debian, apt, thanks to [Tetralet](https://github.com/Tetralet)
+ * Debian/Ubuntu apt, thanks to [Tetralet](https://github.com/Tetralet)
   * deb http://debian.luna.com.tw/debian ./
-  * deb http://debian.luna.com.tw/wheezy ./
   * deb http://debian.luna.com.tw/ubuntu ./
-  * deb http://debian.luna.com.tw/oneiric ./
  * Exherbo [Unofficial]
   * cave resolve -x hime
  * Ubuntu [daily build ppa] (https://code.launchpad.net/~hime-team/+archive/hime), thanks to [Rex Tsai](https://launchpad.net/~chihchun)
