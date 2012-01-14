@@ -7,7 +7,7 @@
 * Development
   * coding style
   * documentation
-  * replace eggtrayicon with gtk_status_icon.
+  * replace eggtrayicon with gtk_status_icon. <- 已取代。
 
 * Misc
   * 提供使用手冊
