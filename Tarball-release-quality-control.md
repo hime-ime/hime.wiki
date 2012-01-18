@@ -6,7 +6,7 @@
   * git add ChangeLog
   * git commit -m ' * Release 9.5.2.7'
   * git tag v9.5.2.7
-  * push to github (記得要加 --tags 參數，例如 git push --tags), 如果忘記加 --tags 沒關係，再 push 一次加上 --tags 參數即可。v0.9 和 v0.9.9 release 時都是第一次 push 沒加 --tags XD
+  * push to github (記得要加 --tags 參數，例如 git push --tags), 如果忘記加 --tags 沒關係，不會怎樣。再 push 一次加上 --tags 參數即可。
   * push 成功後會在 https://github.com/caleb-/hime/tags 出現 tag, 可在後方下載到 TAR.GZ
   * 此 tarball 除了多個 .gitignore 還有 dirname 不同之外，應該要和剛剛 make-tarball 生成的 tarball 100% match
   * 可以把 github 的 tarball 和 make-tarball 的 tarball 解開後 diff -Nur 檢查看看。
