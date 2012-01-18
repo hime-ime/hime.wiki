@@ -1,7 +1,7 @@
  * 修改 ChangeLog 第一行，改成想要的版本號，比如 9.5.2.7 注意不要有任何 space 或 tab
  * 執行 distro/dev-tools/scripts/make-tarball
   * 如果版本號有 space / tab / BOM 等問題，會跳出紅色警告並停止。
-  * 如果沒問題的話會顯示版本號，然後過一會生出 tarball 放在當前目錄下的 ../
+  * 如果沒問題的話會顯示版本號，然後過一會兒生出 tarball 放在當前目錄下的 ../
  * 檢查沒問題的話就可以
   * git add ChangeLog
   * git commit -m ' * Release 9.5.2.7'
