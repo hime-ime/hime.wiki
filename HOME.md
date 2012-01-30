@@ -4,11 +4,10 @@
   * Please use Chinese, English, or Japanese to write wiki pages.
  * 本 wiki 使用授權：Creative Commons 姓名標示 3.0 Unported (CC BY 3.0)
   * [License of this wiki](https://github.com/caleb-/hime/wiki/License-of-hime-wiki): Creative Commons Attribution 3.0 Unported (CC BY 3.0)
- * 常見問題與回答
-  * [FAQ](https://github.com/caleb-/hime/wiki/FAQ)
-  * [各大發行版安裝包及編譯系統](https://github.com/caleb-/hime/wiki/prebuilds-and-auto-build-scripts-of-distros) (Installing on various distributions)
-  * [HIME 開發指南](https://github.com/caleb-/hime/wiki/Development-Guide) (Development Guide)
-  * [提供 icon 請選擇想使用的 license](https://github.com/caleb-/hime/wiki/License-of-hime-icon) (Please choose license used in your icon)
+ * [常見問題與回答 | Frequently Asked Questions](https://github.com/caleb-/hime/wiki/FAQ)
+ * [各大發行版安裝包及編譯系統](https://github.com/caleb-/hime/wiki/prebuilds-and-auto-build-scripts-of-distros) (Installing on various distributions)
+ * [HIME 開發指南](https://github.com/caleb-/hime/wiki/Development-Guide) (Development Guide)
+ * [提供 icon 請選擇想使用的 license](https://github.com/caleb-/hime/wiki/License-of-hime-icon) (Please choose license used in your icon)
  * 待辦事項
   * [TODO](https://github.com/caleb-/hime/wiki/TODO)
  * 常用的詞語沒在詞庫中？字詞的輸入按鍵組合有誤？
