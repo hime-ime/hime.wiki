@@ -5,17 +5,14 @@
  * 本 wiki 使用授權：Creative Commons 姓名標示 3.0 Unported (CC BY 3.0)
   * [License of this wiki](https://github.com/caleb-/hime/wiki/License-of-hime-wiki): Creative Commons Attribution 3.0 Unported (CC BY 3.0)
  * [常見問題與回答 | Frequently Asked Questions](https://github.com/caleb-/hime/wiki/FAQ)
- * [各大發行版安裝包及編譯系統](https://github.com/caleb-/hime/wiki/prebuilds-and-auto-build-scripts-of-distros) (Installing on various distributions)
- * [HIME 開發指南](https://github.com/caleb-/hime/wiki/Development-Guide) (Development Guide)
- * [提供 icon 請選擇想使用的 license](https://github.com/caleb-/hime/wiki/License-of-hime-icon) (Please choose license used in your icon)
- * 待辦事項
-  * [TODO](https://github.com/caleb-/hime/wiki/TODO)
+ * [各大發行版安裝包及編譯系統 | Installing on various distributions](https://github.com/caleb-/hime/wiki/prebuilds-and-auto-build-scripts-of-distros)
+ * [HIME 開發指南 | HIME Development Guide](https://github.com/caleb-/hime/wiki/Development-Guide) 
+ * [提供 icon 請選擇想使用的 license | Please choose license used in your icon](https://github.com/caleb-/hime/wiki/License-of-hime-icon) 
+ * [待辦事項 | TODO](https://github.com/caleb-/hime/wiki/TODO)
  * 常用的詞語沒在詞庫中？字詞的輸入按鍵組合有誤？
   * [HIME / GCIN詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW#gid=0)
- * wiki 所有頁面一覽
-  * [wiki page list](https://github.com/caleb-/hime/wiki/_pages)
-
- * 參考資源
+ * [wiki 所有頁面一覽 | A list of all wiki pages](https://github.com/caleb-/hime/wiki/_pages)
+ * 參考資源 | Reference resources
   * [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
   * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html)
   * [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html)
