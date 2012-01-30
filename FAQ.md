@@ -6,7 +6,7 @@
    * [各大發行版安裝包及編譯系統](https://github.com/caleb-/hime/wiki/prebuilds-and-auto-build-scripts-of-distros) (Installing on various distributions)
  * 為什麼（詞音的）詞庫不會隨著HIME更新？
    * 目前輸入法的設計不會更新詞庫資料，細節請見[issue #136](https://github.com/caleb-/hime/issues/136)。
- * （限經由Tetralet的套件庫安裝的HIME輸入法）為什麼鍵盤左側的Shift按鍵不能切換中英文模式了？
+ * （目前適用於經由Tetralet套件庫安裝的HIME輸入法）為什麼鍵盤左側的Shift按鍵不能切換中英文模式了？
    * 由於左側的Shift按鍵容易造成誤按的情形，目前Tetralet套件庫內的HIME套件切換中英文模式的預設按鍵已變更為「右側Shift按鍵」，如果您需要使用「左側Shift按鍵」切換中英文模式可以至「（版本0.9.9）對HIME輸入法圖示點擊右鍵→『注音/詞音/拼音設定』→『(詞音)切換[中/英]輸入』」變更切換中英文輸入的按鍵。
  * 要怎麼看到 v0.9 有趣的 timestamp？
    * git clone and use "git show v0.9" to see the tag Date:
