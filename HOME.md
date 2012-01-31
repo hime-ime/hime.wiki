@@ -12,7 +12,5 @@
  * 常用的詞語沒在詞庫中？字詞的輸入按鍵組合有誤？
   * [HIME / GCIN詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW#gid=0)
  * 參考資源 | Reference resources
-  * [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
-  * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html)
-  * [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html)
+  * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html) | [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html) | [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
  * [wiki 所有頁面一覽 | A list of all wiki pages](https://github.com/caleb-/hime/wiki/_pages)
