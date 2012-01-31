@@ -11,6 +11,12 @@
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu precise main
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu oneiric main
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu natty main
+ * openSuSE [11.4/12.1/Factory/Tumbleweed] repository, thanks to [MargueriteSu](http://zh.opensuse.org/User:MargueriteSu)
+  * sudo zypper ar -f http://download.opensuse.org/repositories/home:/opensuse_zh/openSUSE_12.1/ opensuse_zh
+  * sudo zypper ref
+  * sudo zypper in hime hime-qt4-immodule hime-gtk3-immodule hime-anthy hime-chewing hime-icon-themes hime-tables
+  * Change openSUSE_12.1 to openSUSE_11.4/openSUSE_Factory/openSUSE_Tumbleweed.
+  * Same hierarchy as Luna instead of Debian. no qt3-immodule, since SuSE do not need it. 
  * Fedora prebuild binary
   * [fc16.0.9-20111229git27f986c0 i686 x86_64](http://koji.fedoraproject.org/koji/taskinfo?taskID=3610161)
  * Mageia official  
