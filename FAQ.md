@@ -1,7 +1,7 @@
  * "HIME" 怎麼念？ | How to pronounce "HIME"?
    * HIME 在日語中是「姫」，公主的意思，發音為「ひめ」。中文沒有對應的音，英文發音看底下。
    * The Japanese word Hime, meaning "princess", is pronounced like this: pronounce Hi like the English word "he", then pronounce me like the English word "may" or the "Me" in "Merry Christmas".
- * 要怎麼安裝或編譯？
+ * 要怎麼編譯或安裝HIME？ | How to compile or install HIME?
    * [各大發行版安裝包及編譯系統](https://github.com/caleb-/hime/wiki/prebuilds-and-auto-build-scripts-of-distros) (Installing on various distributions)
  * 為什麼（詞音的）詞庫不會隨著HIME更新？
    * 目前輸入法的設計不會更新詞庫資料，細節請見[issue #136](https://github.com/caleb-/hime/issues/136)。
