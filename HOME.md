@@ -9,7 +9,7 @@
  * [HIME 開發指南 | HIME Development Guide](https://github.com/caleb-/hime/wiki/Development-Guide) 
  * [提供 icon 請選擇想使用的授權條款 | Please choose license used in your icon](https://github.com/caleb-/hime/wiki/License-of-hime-icon) 
  * [待辦事項 | TODO](https://github.com/caleb-/hime/wiki/TODO)
- * 常用的詞語沒在詞庫中？字詞的輸入按鍵組合有誤？
+ * 常用的詞語沒在詞庫中？字的輸入按鍵組合有誤？
   * [HIME / GCIN詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW#gid=0)
  * 跟H.I.M.E.有不相容問題的軟體清單（大部份是該軟體的bug，需要有人去建檔(file)該軟體的bug report者）
  * 參考資源 | Reference resources
