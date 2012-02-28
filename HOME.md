@@ -7,7 +7,7 @@
  * [常見問題與回答 | Frequently Asked Questions](https://github.com/caleb-/hime/wiki/FAQ)
  * [各大發行版安裝包及編譯系統 | Installing on various distributions](https://github.com/caleb-/hime/wiki/prebuilds-and-auto-build-scripts-of-distros)
  * [HIME 開發指南 | HIME Development Guide](https://github.com/caleb-/hime/wiki/Development-Guide) 
- * [提供 icon 請選擇想使用的 license | Please choose license used in your icon](https://github.com/caleb-/hime/wiki/License-of-hime-icon) 
+ * [提供 icon 請選擇想使用的授權條款 | Please choose license used in your icon](https://github.com/caleb-/hime/wiki/License-of-hime-icon) 
  * [待辦事項 | TODO](https://github.com/caleb-/hime/wiki/TODO)
  * 常用的詞語沒在詞庫中？字詞的輸入按鍵組合有誤？
   * [HIME / GCIN詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW#gid=0)
