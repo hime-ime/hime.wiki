@@ -5,7 +5,7 @@
  * 本 wiki 使用授權：Creative Commons 姓名標示 3.0 Unported (CC BY 3.0)
   * [License of this wiki](https://github.com/caleb-/hime/wiki/License-of-hime-wiki): Creative Commons Attribution 3.0 Unported (CC BY 3.0)
  * [常見問題與回答 | Frequently Asked Questions](https://github.com/caleb-/hime/wiki/FAQ)
- * [各個Linux發行版本預先build好的套件以及auto build scripts | Prebuilds and auto build scripts for each linux distributions](https://github.com/caleb-/hime/wiki/%E5%90%84%E5%80%8BLinux%E7%99%BC%E8%A1%8C%E7%89%88%E6%9C%AC%E9%A0%90%E5%85%88build%E5%A5%BD%E7%9A%84%E5%A5%97%E4%BB%B6%E4%BB%A5%E5%8F%8Aauto-build-scripts-|-Prebuilds-and-auto-build-scripts-for-each-linux-distributions)
+ * [各個Linux發行版本預先build好的套件以及auto build scripts | Prebuild packages and auto build scripts for each of linux distributions](https://github.com/caleb-/hime/wiki/%E5%90%84%E5%80%8BLinux%E7%99%BC%E8%A1%8C%E7%89%88%E6%9C%AC%E9%A0%90%E5%85%88build%E5%A5%BD%E7%9A%84%E5%A5%97%E4%BB%B6%E4%BB%A5%E5%8F%8Aauto-build-scripts-|-Prebuild-packages-and-auto-build-scripts-for-each-of-linux-distributions)
  * [HIME 開發指南 | HIME Development Guide](https://github.com/caleb-/hime/wiki/Development-Guide) 
  * [提供 icon 請選擇想使用的授權條款 | Please choose license used in your icon](https://github.com/caleb-/hime/wiki/License-of-hime-icon) 
  * [待辦事項 | TODO](https://github.com/caleb-/hime/wiki/TODO)
