@@ -1,6 +1,3 @@
- * Ubuntu
+這裡原本有內容，直到被 @tytsim 射了一箭 :P
 
- * Linux Mint
-   * Linux Mint 12 Lisa(incomplete)
-     * 必要套件 | required packages→libxtst-dev
-     * 新酷音支援 | chewing support→libchewing3-dev
+see : [Dependencies for building HIME.](https://gist.github.com/eea6ad7d5f36d3a52148)
