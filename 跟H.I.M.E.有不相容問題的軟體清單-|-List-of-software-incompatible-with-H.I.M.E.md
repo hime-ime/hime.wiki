@@ -1,5 +1,14 @@
 通常這些問題都是對方軟體沒有處理好鍵盤event的程式缺陷，敬請協助建檔(file)程式缺陷報告至upstream的bug tracker  
 
-* Codeblocks (enter)  尚未建檔bug report 於upstream  
-* aMule (enter)  尚未建檔bug report 於upstream  
-* Gnome 3 (search bar)  https://bugzilla.gnome.org/show_bug.cgi?id=669080  
+* Codeblocks (吃掉Ctrl-Space、Enter)  
+ * https://github.com/caleb-/hime/issues/100
+ * http://developer.berlios.de/bugs/?func=detailbug&bug_id=10115&group_id=5358
+* aMule (吃掉enter)  
+ * https://github.com/caleb-/hime/issues/248
+ * 尚未建檔程式缺陷報告於upstream
+* Gnome 3 (search bar 不讓輸入區出現、跟輸入法一起吃掉Enter)
+ * https://github.com/caleb-/hime/issues/244
+ * https://bugzilla.gnome.org/show_bug.cgi?id=669080  
+* totem 3.0.1 （吃掉(Ctrl-)Space）
+ * https://github.com/caleb-/hime/issues/323
+ * https://bugzilla.gnome.org/show_bug.cgi?id=672774
