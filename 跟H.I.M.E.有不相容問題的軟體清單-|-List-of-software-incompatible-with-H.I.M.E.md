@@ -1,6 +1,6 @@
 通常這些問題都是對方軟體沒有處理好鍵盤event的程式缺陷，敬請協助建檔(file)程式缺陷報告至upstream的bug tracker  
 
-* Codeblocks (吃掉Ctrl-Space、Enter)  
+* Code::Blocks (吃掉Ctrl-Space、Enter)  
  * https://github.com/caleb-/hime/issues/100
  * http://developer.berlios.de/bugs/?func=detailbug&bug_id=10115&group_id=5358
 * aMule (吃掉enter)  
