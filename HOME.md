@@ -12,7 +12,7 @@
  * [待辦事項 | TODO](https://github.com/caleb-/hime/wiki/TODO)
  * 常用的詞語沒在詞庫中？字的輸入按鍵組合有誤？
   * [HIME / GCIN詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW#gid=0)
- * 跟H.I.M.E.有不相容問題的軟體清單（大部份是該軟體的bug，需要有人去建檔(file)該軟體的bug report者）
+ * [跟H.I.M.E.有不相容問題的軟體清單（大部份是該軟體的bug，需要有人去建檔(file)該軟體的bug report者）](https://github.com/caleb-/hime/wiki/%E8%B7%9FH.I.M.E.%E6%9C%89%E4%B8%8D%E7%9B%B8%E5%AE%B9%E5%95%8F%E9%A1%8C%E7%9A%84%E8%BB%9F%E9%AB%94%E6%B8%85%E5%96%AE-|-List-of-software-incompatible-with-H.I.M.E)
  * 參考資源 | Reference resources
   * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html) | [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html) | [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
  * [wiki 所有頁面一覽 | A list of all wiki pages](https://github.com/caleb-/hime/wiki/_pages)
