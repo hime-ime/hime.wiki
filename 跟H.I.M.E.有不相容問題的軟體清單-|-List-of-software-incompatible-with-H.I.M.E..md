@@ -15,3 +15,6 @@
 * Nautilus 3 （輸入區的位置會擋到編輯檔案名稱的text box）
  * https://github.com/caleb-/hime/issues/222
  * 尚未於upstream的bug tracker建檔程式缺陷報告
+* Pidgin（吃掉Page Up/Down）
+ * https://github.com/caleb-/hime/issues/91
+ * 尚未於upstream的bug tracker建檔程式缺陷報告
