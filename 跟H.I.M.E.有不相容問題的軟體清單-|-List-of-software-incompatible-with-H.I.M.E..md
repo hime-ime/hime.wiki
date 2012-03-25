@@ -5,7 +5,7 @@
  * http://developer.berlios.de/bugs/?func=detailbug&bug_id=10115&group_id=5358
 * aMule (吃掉enter)  
  * https://github.com/caleb-/hime/issues/248
- * 尚未建檔程式缺陷報告於upstream
+ * 尚未於upstream的bug tracker建檔程式缺陷報告
 * Gnome 3 (search bar 不讓輸入區出現、跟輸入法一起吃掉Enter)
  * https://github.com/caleb-/hime/issues/244
  * https://bugzilla.gnome.org/show_bug.cgi?id=669080  
@@ -14,4 +14,4 @@
  * https://bugzilla.gnome.org/show_bug.cgi?id=672774
 * Nautilus 3 （輸入區的位置會擋到編輯檔案名稱的text box）
  * https://github.com/caleb-/hime/issues/222
- * 尚未建檔程式缺陷報告於upstream
+ * 尚未於upstream的bug tracker建檔程式缺陷報告
