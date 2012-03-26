@@ -12,6 +12,7 @@
 * totem 3.0.1 （吃掉(Ctrl-)Space）
  * https://github.com/caleb-/hime/issues/323
  * https://bugzilla.gnome.org/show_bug.cgi?id=672774
+ * 似乎已經被totem軟體開發者修正了，更新totem版本應該可以解決...吧
 * Nautilus 3 （輸入區的位置會擋到編輯檔案名稱的text box）
  * https://github.com/caleb-/hime/issues/222
  * 尚未於upstream的bug tracker建檔程式缺陷報告
