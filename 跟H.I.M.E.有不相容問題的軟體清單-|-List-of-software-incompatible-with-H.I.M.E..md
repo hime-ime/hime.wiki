@@ -19,3 +19,6 @@
 * Pidgin（吃掉Page Up/Down）
  * https://github.com/caleb-/hime/issues/91
  * 尚未於upstream的bug tracker建檔程式缺陷報告
+* Adobe Flash（無法啟動輸入法）
+ * https://github.com/caleb-/hime/issues/324
+ * 尚未於upstream的bug tracker建檔程式缺陷報告
