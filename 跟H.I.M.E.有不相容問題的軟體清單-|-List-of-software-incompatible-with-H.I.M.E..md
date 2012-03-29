@@ -9,9 +9,9 @@
 * Gnome 3 (search bar 不讓輸入區出現、跟輸入法一起吃掉Enter)
  * https://github.com/caleb-/hime/issues/244
  * https://bugzilla.gnome.org/show_bug.cgi?id=669080  
-* totem 3.0.1 （吃掉(Ctrl-)Space）
- * https://github.com/caleb-/hime/issues/323
- * https://bugzilla.gnome.org/show_bug.cgi?id=672774
+* <del>totem 3.0.1 （吃掉(Ctrl-)Space）</del>
+ * <del>https://github.com/caleb-/hime/issues/323 </del>
+ * <del>https://bugzilla.gnome.org/show_bug.cgi?id=672774 </del>
  * 似乎已經被totem軟體開發者修正了，更新totem版本應該可以解決...吧
 * Nautilus 3 （輸入區的位置會擋到編輯檔案名稱的text box）
  * https://github.com/caleb-/hime/issues/222
