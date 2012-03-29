@@ -23,3 +23,6 @@
 * Adobe Flash（無法啟動輸入法）
  * https://github.com/caleb-/hime/issues/324
  * 尚未於upstream的bug tracker建檔程式缺陷報告
+* Empathy 0.9.9-1 (Ubuntu 12.04 amd64)
+ * 尚未於H.I.M.E.的bug tracker建檔程式缺陷報告
+ * 尚未於upstream的bug tracker建檔程式缺陷報告
