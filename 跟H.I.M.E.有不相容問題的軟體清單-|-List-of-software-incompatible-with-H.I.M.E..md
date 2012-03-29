@@ -1,5 +1,5 @@
 通常這些問題都是對方軟體沒有處理好鍵盤event的程式缺陷，敬請協助建檔(file)程式缺陷報告至upstream的bug tracker  
-至於對方會不會修…就不是我們的問題囉:D  
+至於對方會不會修…就不是我們能干涉的囉:D  
 
 * Code::Blocks (吃掉Ctrl-Space、Enter)  
  * https://github.com/caleb-/hime/issues/100
