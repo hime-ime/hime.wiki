@@ -29,3 +29,6 @@
 * Git GUI（有一定機率無法使用輸入法）
  * https://github.com/caleb-/hime/issues/330
  * 尚未於upstream的bug tracker建檔程式缺陷報告
+* xchat-gnome （會吃掉上、下方向鍵）
+ * https://github.com/caleb-/hime/issues/332
+ * 尚未於upstream的bug tracker建檔程式缺陷報告
