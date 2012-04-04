@@ -32,3 +32,6 @@
 * xchat-gnome （會吃掉上、下方向鍵）
  * https://github.com/caleb-/hime/issues/332
  * 尚未於upstream的bug tracker建檔程式缺陷報告
+* Ubuntu 12.04 Unity 3D 搜索列 （H.I.M.E.無法獲得key event）
+ * https://github.com/caleb-/hime/issues/336
+ * https://bugs.launchpad.net/ubuntu/+source/unity/+bug/973808
