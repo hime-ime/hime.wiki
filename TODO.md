@@ -8,6 +8,7 @@
   * coding style
   * documentation
   * replace eggtrayicon with gtk_status_icon. <- 已取代。
+  * 讓 hime 自動抓到 gtab, 不需要修改 gtab.list 就出現在選單裡
 
 * Misc
   * 提供使用手冊
