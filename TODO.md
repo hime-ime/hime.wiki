@@ -1,13 +1,14 @@
 * 新的 TODO 盡量扔 issue 去吧，這裡反正沒人看 XD
 
 * Build & Installation
-  * rewirte configure script <- 已大致解決 Qt auto-detect 問題，也大致相容 autotools 行為了。
-  * fix compilation warning <- 漫漫長路…
+  * Rewirte configure script <- 已大致解決 Qt auto-detect 問題，也大致相容 autotools 行為了。
+  * Fix compilation warning <- 漫漫長路…
 
 * Development
-  * coding style
-  * documentation
-  * replace eggtrayicon with gtk_status_icon. <- 已取代。
+  * Coding style
+  * Documentation
+  * Replace eggtrayicon with gtk_status_icon. <- 已取代。
+  * 讓 hime 直接吃cin
   * 讓 hime 自動抓到 gtab, 不需要修改 gtab.list 就出現在選單裡
 
 * Misc
