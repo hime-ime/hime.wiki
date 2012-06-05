@@ -12,7 +12,7 @@ _You can quickly find appropriate packages for your distros' package management 
 除了編譯工具外，編譯 HIME 需要以下套件：  
 Besides building tools, some dependencies are required as follow:
 <table>
-<tr><th>軟體套件庫（發行板）分類<br />Software Package Repository (distribution) Categories</th><th>必要軟體套件<br />Compulsory software packages</th><th>QT3/4輸入法模組<sup>（選用，基於Qt的應用程式與KDE桌面環境需要此模組）</sup><br />QT3/4 IM module<sup>(optional, needed for applications based on Qt and KDE Desktop Environment)</sup></th><th>日本語入力<sup>（選用）</sup><br />Anthy input method support<sup>(optional)</sup></th><th>新酷音輸入法支援<sup>（選用）</sup><br />Chewing input method support<sup>(optional)</sup></th></tr>
+<tr><th>軟體套件庫（發行板）分類<br />Software Package Repository (distribution) Categories</th><th>必要軟體套件<br />Compulsory software packages</th><th>QT3/4輸入法模組<sup>（選用，基於Qt的應用程式與KDE桌面環境需要此模組）</sup><br />QT3/4 IM module<sup>(optional, needed for applications based on Qt and K Desktop Environment(KDE))</sup></th><th>日本語入力<sup>（選用）</sup><br />Anthy input method support<sup>(optional)</sup></th><th>新酷音輸入法支援<sup>（選用）</sup><br />Chewing input method support<sup>(optional)</sup></th></tr>
 <tr><td>Arch based (Pacman) (Arch Linux, Chakra)
 </td><td>libxtst<br />gtk2/gtk3</td><td>qt3/qt</td><td>anthy</td><td>libchewing</td></tr>
 <tr><td>Debian based (dpkg) (Debian, Ubuntu<sup>+</sup>, Linux Mint<sup>+</sup>, EasyPeasy)</td><td>libxtst-dev<br />libgtk2.0-dev/libgtk-3-dev</td><td>libqt3-mt-dev /<br />libqt4-dev</td><td>libanthy-dev</td><td>libchewing3-dev</td></tr>
