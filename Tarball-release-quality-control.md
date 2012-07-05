@@ -5,6 +5,7 @@
   * 如果沒問題的話會顯示版本號，然後過一會兒生出 tarball 放在當前目錄下的 ../
  * 檢查沒問題的話就可以
   * git add ChangeLog
+  * git add distro/freebsd/Makefile
   * git commit -m ' * Release 9.5.2.7'
   * git tag v9.5.2.7
   * push to github, 記得要加 --tags 參數，例如 git push --tags, 如果忘記加 --tags 沒關係，不會怎樣，再 push 一次加上 --tags 參數即可。
