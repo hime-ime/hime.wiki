@@ -9,7 +9,7 @@ Prerequisite:
 
 Build:
 
-    $ git clone git://github.com/caleb-/hime.git
+    $ git clone git://github.com/hime-ime/hime.git
     $ cd hime/
     $ ./distro/fedora/gen-rpm
 
