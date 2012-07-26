@@ -17,5 +17,5 @@ Besides building tools, some dependencies are required as follow:
 
 Key:  '<sup>+</sup>': For using AppIndicator (tray currently for Unity Desktop Environment) in Ubuntu based distros, install libappindicator-dev (GTK+2) or libappindicator3-dev (GTK+3) package.
 
-上述軟體套件於build HIME完成後即可安全移除以釋放磁碟空間。<br />
-Software packages mentioned above can be safely remove after Building HIME to free disk space.
+上述軟體套件於build HIME完成後即可安全移除以釋放磁碟空間（被其他軟體套件依賴例外）。<br />
+Software packages mentioned above can be safely remove after Building HIME to free disk space(exeption:depended by other software packages).
