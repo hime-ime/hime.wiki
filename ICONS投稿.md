@@ -3,7 +3,7 @@
 
 ***
 
-![https://dl.dropbox.com/u/1776218/hime_preview.png]
+![hime](https://dl.dropbox.com/u/1776218/hime_preview.png)
 license:CC-BY-SA; 投稿者:kuanyui
 
 
