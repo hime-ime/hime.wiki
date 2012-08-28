@@ -4,7 +4,7 @@
 ***
 
 ![hime](https://dl.dropbox.com/u/1776218/hime_preview.png)
-license:CC-BY-SA; 投稿者:kuanyui
+license:GFDL 1.3; 投稿者:kuanyui
 
 
 ![HIME+維基娘 by petercommand fdl 1.2](http://dl.dropbox.com/u/15321312/hime-2.png)
