@@ -3,6 +3,10 @@
 
 ***
 
+![https://dl.dropbox.com/u/1776218/hime_preview.png]
+license:CC-BY-SA; 投稿者:kuanyui
+
+
 ![HIME+維基娘 by petercommand fdl 1.2](http://dl.dropbox.com/u/15321312/hime-2.png)
 HIME+維基娘 改自Wikipe-tan, license: fdl 1.2, 投稿者：petercommand
 
