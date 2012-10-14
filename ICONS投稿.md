@@ -27,7 +27,7 @@ HIME+維基娘 改自Wikipe-tan, license: fdl 1.2, 投稿者：petercommand
 
 背景色只是參考，這套可以用在任何深色背景的 panel 上。另有一套給淡色背景的，如果有要我再放上來。
 
-![mono-amb](https://lh3.googleusercontent.com/-SJJhnqAjZvY/UHrqUMW_s-I/AAAAAAAALcc/i-hqI4KLoho/s630/mono-amb.png)
+![mono-amb](https://lh5.googleusercontent.com/-hE615LdKkKM/UHr_sz56P7I/AAAAAAAALdA/WVztwhXiR5Q/s630/mono-amb.png)
 
-[Google Drive 連結: mono-amb.tar.gz](https://docs.google.com/open?id=0BxolylA6vlKBdThqN0pOemV2OFE)
+[Google Drive 連結： mono-amb.tar.gz](https://docs.google.com/open?id=0BxolylA6vlKBc3lSVVZXVXVGdFE)
 license: CC-BY 3.0 投稿者：hansioux
