@@ -17,3 +17,17 @@ HIME+維基娘 改自Wikipe-tan, license: fdl 1.2, 投稿者：petercommand
 興高采烈地畫了就扔上來，完全自繪。原檔是svg，可是不知道該怎麼上傳向量檔……HiME的i是作者偷渡自己的偏好，正式決定了名字之後還可以改。license: CC-BY 3.0 投稿者：林雪凡
 
 -->Vdragon:這個圖示如果縮小的話好像...看不清楚吧？
+
+
+***
+
+這邊是只能投 hime 的主 icon 還是 pixmaps 底下的 icons 也可以投啊？
+
+之前在 gcin 那邊投過，這次多加 hime 有的俄文與越南文。
+
+背景色只是參考，這套可以用在任何深色背景的 panel 上。另有一套給淡色背景的，如果有要我再放上來。
+
+![mono-amb](https://lh3.googleusercontent.com/-SJJhnqAjZvY/UHrqUMW_s-I/AAAAAAAALcc/i-hqI4KLoho/s630/mono-amb.png)
+
+[Google Drive 連結: mono-amb.tar.gz](https://docs.google.com/open?id=0BxolylA6vlKBdThqN0pOemV2OFE)
+license: CC-BY 3.0 投稿者：hansioux
