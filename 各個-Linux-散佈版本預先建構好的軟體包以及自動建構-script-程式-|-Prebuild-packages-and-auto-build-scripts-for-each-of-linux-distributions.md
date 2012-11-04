@@ -6,7 +6,7 @@
   * deb http://debian.luna.com.tw/ubuntu ./
  * Exherbo [Unofficial]
   * cave resolve -x hime
- * Ubuntu [daily build ppa] (https://code.launchpad.net/~hime-team/+archive/hime), thanks to [Rex Tsai](https://launchpad.net/~chihchun)
+ * Ubuntu [daily build ppa] (https://code.launchpad.net/~hime-team/+archive/hime), thanks to [Rex Tsai](https://launchpad.net/~chihchun) （目前(2012/11/05)暫時無法正常運作 by Vdragon）
   * apt-add-repository ppa:hime-team/hime
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu precise main
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu oneiric main
