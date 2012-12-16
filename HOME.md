@@ -8,7 +8,7 @@
  * [各個Linux發行版本預先build好的套件以及auto build scripts | Prebuild packages and auto build scripts for each of linux distributions](https://github.com/hime-ime/hime/wiki/%E5%90%84%E5%80%8BLinux%E7%99%BC%E8%A1%8C%E7%89%88%E6%9C%AC%E9%A0%90%E5%85%88build%E5%A5%BD%E7%9A%84%E5%A5%97%E4%BB%B6%E4%BB%A5%E5%8F%8Aauto-build-scripts-|-Prebuild-packages-and-auto-build-scripts-for-each-of-linux-distributions)
   * [編譯 HIME 的軟體相依性 | Software dependencies for building HIME] (https://github.com/hime-ime/hime/wiki/%E7%B7%A8%E8%AD%AF-HIME-%E7%9A%84%E8%BB%9F%E9%AB%94%E7%9B%B8%E4%BE%9D%E6%80%A7-%7C-Software-dependencies-for-building-HIME)
  * [HIME 開發指南 | HIME Development Guide](https://github.com/hime-ime/hime/wiki/Development-Guide) 
- * [提供 icon 請選擇想使用的授權條款 | Please choose license used in your icon](https://github.com/hime-ime/hime/wiki/License-of-hime-icon) 
+ * [提供 icon 請選擇想使用的授權條款 | Please choose license used in your icon](https://github.com/hime-ime/hime/wiki/HIME%E5%9C%96%E7%A4%BA%E7%9A%84%E6%8E%88%E6%AC%8A%E6%A2%9D%E6%AC%BE-|-License-of-hime-icon) 
  * [待辦事項 | TODO](https://github.com/hime-ime/hime/wiki/TODO)
  * 常用的詞語沒在詞庫中？字的輸入按鍵組合有誤？
   * [HIME / GCIN詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW#gid=0)
