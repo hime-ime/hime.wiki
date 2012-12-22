@@ -1,4 +1,5 @@
-# 首頁
+# /* Workaround to make header below appear */ #
+# Hime wiki 首頁 #
  * 歡迎加入改進HIME wiki的行列！  
    Welcome to participate in improving HIME wiki!
  * 敬請使用中文、英文、日文撰寫 wiki 頁面。頁面標題請使用英文。  
@@ -27,5 +28,5 @@ Hime wiki uses [Creative Commons Attribution 3.0 Unported (CC BY 3.0)](http://cr
  * 參考資源  
    Reference resources
   * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html) | [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html) | [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
- * [wiki 所有頁面一覽
+ * [Hime wiki 所有頁面一覽  
    A list of all wiki pages](https://github.com/hime-ime/hime/wiki/_pages)
