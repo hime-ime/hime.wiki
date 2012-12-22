@@ -7,32 +7,37 @@
    * Hime wiki 採用 [Creative Commons 姓名標示 3.0 Unported (CC BY 3.0)](http://creativecommons.org/licenses/by/3.0/) 授權條款  
      Hime wiki uses [Creative Commons Attribution 3.0 Unported (CC BY 3.0)](http://creativecommons.org/licenses/by/3.0/) license
      * 授權條款的[正體中文翻譯](http://creativecommons.org/licenses/by/3.0/deed.zh_TW)（僅供參考）
- * [常見問題與解答  
-   Frequently Asked Questions](https://github.com/hime-ime/hime/wiki/FAQ)
- * 安裝 HIME
+ * 安裝 HIME  
+   Install HIME
    * [各個 GNU/Linux 散佈版預先建構好的軟體包  
-     Prebuilt packages and auto build scripts for each Linux distributions](https://github.com/hime-ime/hime/wiki/Prebuilt-packages-and-auto-build-scripts-for-Linux-distributions)
-   * 從 source code 自動建構 Hime 的軟體包
+     Prebuilt packages for each Linux distributions](https://github.com/hime-ime/hime/wiki/Prebuilt-packages-for-Linux-distributions)
+   * 自 source code 自動建構 Hime 的軟體包
      * [如何建構 Debian 軟體包  
        How to build deb](https://github.com/hime-ime/hime/wiki/How-to-build-deb)
      * [如何建構 RPM 軟體包  
        How to build rpm](https://github.com/hime-ime/hime/wiki/How-to-build-rpm)
      * [建構 HIME 需要用到的軟體  
        Software dependencies for building HIME] (https://github.com/hime-ime/hime/wiki/Software-dependencies-for-building-HIME)
- * [HIME 開發指南  
-   HIME Development Guide](https://github.com/hime-ime/hime/wiki/Development-Guide) 
- * [使用者所貢獻的 Hime 圖示  
-   User contributed Hime icons](https://github.com/hime-ime/hime/wiki/User-contributed-Hime-icons)
-   * [貢獻 Hime 圖示請選擇想使用的授權條款  
-     Please choose a license for the Hime icon you contribute](https://github.com/hime-ime/hime/wiki/License-of-user-contributed-Hime-icon) 
- * [待辦事項  
-   TODO](https://github.com/hime-ime/hime/wiki/TODO)
- * 常用的詞語沒在詞庫中？字的輸入按鍵組合有誤？
-  * [HIME/GCIN 詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW)
- * [跟 H.I.M.E. 有不相容問題的軟體清單  
-   List of software incompatible with H.I.M.E.](https://github.com/hime-ime/hime/wiki/List-of-software-incompatible-with-H.I.M.E.)
- * 參考資源  
-   Reference resources
-  * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html) | [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html) | [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
+ * 遇到問題？  
+   Having problems?
+   * [常見問題與解答  
+     Frequently Asked Questions](https://github.com/hime-ime/hime/wiki/FAQ)
+   * [HIME 問題追蹤系統
+     HIME issue tracker](https://github.com/hime-ime/hime/issues)
+     * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html) | [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html) | [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
+   * [跟 H.I.M.E. 有不相容問題的軟體清單  
+     List of software incompatible with H.I.M.E.](https://github.com/hime-ime/hime/wiki/List-of-software-incompatible-with-H.I.M.E.)
+ * 貢獻 HIME 專案  
+   Contribute to HIME project
+   * [待辦事項  
+     TODO](https://github.com/hime-ime/hime/wiki/TODO)
+   * [HIME 開發指南  
+     HIME Development Guide](https://github.com/hime-ime/hime/wiki/Development-Guide) 
+   * [使用者所貢獻的 Hime 圖示  
+     User contributed Hime icons](https://github.com/hime-ime/hime/wiki/User-contributed-Hime-icons)
+     * [貢獻 Hime 圖示請選擇想使用的授權條款  
+       Please choose a license for the Hime icon you contribute](https://github.com/hime-ime/hime/wiki/License-of-user-contributed-Hime-icon) 
+   * 常用的詞語沒在詞庫中？字的輸入按鍵組合有誤？
+     * [HIME/GCIN 詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW)
  * [Hime wiki 所有頁面一覽  
    A list of all wiki pages](https://github.com/hime-ime/hime/wiki/_pages)
