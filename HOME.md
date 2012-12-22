@@ -28,6 +28,8 @@
      Frequently Asked Questions](https://github.com/hime-ime/hime/wiki/FAQ)
    * [HIME 問題追蹤系統  
      HIME issue tracker](https://github.com/hime-ime/hime/issues)
+     * 請於建檔問題報告前先搜索是否有重複的問題報告  
+       Please search for duplicate issue report before filing a new one
      * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html) | [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html) | [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
    * [跟 H.I.M.E. 有不相容問題的軟體清單  
      List of software incompatible with H.I.M.E.](https://github.com/hime-ime/hime/wiki/List-of-software-incompatible-with-H.I.M.E.)
