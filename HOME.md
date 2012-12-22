@@ -35,12 +35,18 @@
    Contribute to HIME project
    * [待辦事項  
      TODO](https://github.com/hime-ime/hime/wiki/TODO)
+   * [如何提交 Hime 程式修正  
+     How to send patch to hime](https://github.com/hime-ime/hime/wiki/How-to-send-patch-to-hime)
    * [HIME 開發指南  
      HIME Development Guide](https://github.com/hime-ime/hime/wiki/Development-Guide) 
    * [使用者所貢獻的 Hime 圖示  
      User contributed Hime icons](https://github.com/hime-ime/hime/wiki/User-contributed-Hime-icons)
      * [貢獻 Hime 圖示請選擇想使用的授權條款  
        Please choose a license for the Hime icon you contribute](https://github.com/hime-ime/hime/wiki/License-of-user-contributed-Hime-icon) 
+   * [libimetable 草案](https://github.com/hime-ime/hime/wiki/libimetable)
+   * [gtab2cin issues](https://github.com/hime-ime/hime/wiki/gtab2cin-issues)
+   * [（似乎可以移除了？）steps to move hime to hime ime](https://github.com/hime-ime/hime/wiki/steps-to-move-hime-to-hime-ime)
+   * [Tarball release quality control](https://github.com/hime-ime/hime/wiki/Tarball-release-quality-control)
    * 常用的詞語沒在詞庫中？字的輸入按鍵組合有誤？
      * [HIME/GCIN 詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW)
  * [Hime wiki 所有頁面一覽  
