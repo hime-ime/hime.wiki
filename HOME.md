@@ -9,10 +9,16 @@ Hime wiki uses [Creative Commons Attribution 3.0 Unported (CC BY 3.0)](http://cr
    * 授權條款的[正體中文翻譯](http://creativecommons.org/licenses/by/3.0/deed.zh_TW)（僅供參考）
  * [常見問題與解答  
    Frequently Asked Questions](https://github.com/hime-ime/hime/wiki/FAQ)
- * [各個 GNU/Linux 散佈版預先建構好的軟體包以及自動建構軟體包的 script  
-   Prebuilt packages and auto build scripts for each Linux distributions](https://github.com/hime-ime/hime/wiki/Prebuilt-packages-and-auto-build-scripts-for-Linux-distributions)
+ * 安裝 HIME
+   * [各個 GNU/Linux 散佈版預先建構好的軟體包  
+     Prebuilt packages and auto build scripts for each Linux distributions](https://github.com/hime-ime/hime/wiki/Prebuilt-packages-and-auto-build-scripts-for-Linux-distributions)
+   * 從 source code 自動建構 Hime 的軟體包
+     * [如何建構 Debian 軟體包  
+       How to build deb](https://github.com/hime-ime/hime/wiki/How-to-build-deb)
+     * [How to build rpm
+       如何建構 RPM 軟體包](https://github.com/hime-ime/hime/wiki/How-to-build-rpm)
  * [建構 HIME 需要用到的軟體  
-    Software dependencies for building HIME] (https://github.com/hime-ime/hime/wiki/Software-dependencies-for-building-HIME)
+   Software dependencies for building HIME] (https://github.com/hime-ime/hime/wiki/Software-dependencies-for-building-HIME)
  * [HIME 開發指南  
    HIME Development Guide](https://github.com/hime-ime/hime/wiki/Development-Guide) 
  * [使用者所貢獻的 Hime 圖示  
