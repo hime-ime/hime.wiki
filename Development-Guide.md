@@ -1,3 +1,5 @@
+# workaround to show following header #
+# 開發指南 #
  1. Development Policy (or Spirit)
    * [KISS](http://en.wikipedia.org/wiki/KISS_principle)
  * Obtain Source
