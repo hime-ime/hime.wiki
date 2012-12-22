@@ -47,6 +47,7 @@
    * [gtab2cin issues](https://github.com/hime-ime/hime/wiki/gtab2cin-issues)
    * [（似乎可以移除了？）steps to move hime to hime ime](https://github.com/hime-ime/hime/wiki/steps-to-move-hime-to-hime-ime)
    * [Tarball release quality control](https://github.com/hime-ime/hime/wiki/Tarball-release-quality-control)
+   * [Working with Git](https://github.com/hime-ime/hime/wiki/Working-with-Git)
    * 常用的詞語沒在詞庫中？字的輸入按鍵組合有誤？
      * [HIME/GCIN 詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW)
  * [Hime wiki 所有頁面一覽  
