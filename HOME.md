@@ -22,7 +22,7 @@
    Having problems?
    * [常見問題與解答  
      Frequently Asked Questions](https://github.com/hime-ime/hime/wiki/FAQ)
-   * [HIME 問題追蹤系統
+   * [HIME 問題追蹤系統  
      HIME issue tracker](https://github.com/hime-ime/hime/issues)
      * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html) | [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html) | [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
    * [跟 H.I.M.E. 有不相容問題的軟體清單  
