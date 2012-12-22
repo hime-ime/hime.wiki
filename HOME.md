@@ -35,7 +35,7 @@
    Contribute to HIME project
    * [待辦事項  
      TODO](https://github.com/hime-ime/hime/wiki/TODO)
-   * [如何提交 Hime 程式修正  
+   * [如何提交修正(patch)至 Hime 專案  
      How to send patch to hime](https://github.com/hime-ime/hime/wiki/How-to-send-patch-to-hime)
    * [HIME 開發指南  
      HIME Development Guide](https://github.com/hime-ime/hime/wiki/Development-Guide) 
