@@ -23,7 +23,7 @@ Hime wiki uses [Creative Commons Attribution 3.0 Unported (CC BY 3.0)](http://cr
    TODO](https://github.com/hime-ime/hime/wiki/TODO)
  * 常用的詞語沒在詞庫中？字的輸入按鍵組合有誤？
   * [HIME/GCIN 詞音輸入法修正回報頁面](https://docs.google.com/spreadsheet/ccc?key=0AtzYXbnQ2afEdDROcmJwN3FaSG05UmZHWmtmaE5iQ2c&hl=zh_TW)
- * [跟H.I.M.E.有不相容問題的軟體清單  
+ * [跟 H.I.M.E. 有不相容問題的軟體清單  
    List of software incompatible with H.I.M.E.](https://github.com/hime-ime/hime/wiki/List-of-software-incompatible-with-H.I.M.E.)
  * 參考資源  
    Reference resources
