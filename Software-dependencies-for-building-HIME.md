@@ -1,3 +1,5 @@
+# workaround to show following header #
+# 建構 HIME 需要用到的軟體 #
 _您可以快速地透過您使用之發行板套件管理系統內建的搜尋功能尋找到適當的軟體套件。_  
 _You can quickly find appropriate packages for your distros' package management system using it's built-in search utility._
 
