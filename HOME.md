@@ -17,8 +17,8 @@
        How to build deb](https://github.com/hime-ime/hime/wiki/How-to-build-deb)
      * [如何建構 RPM 軟體包  
        How to build rpm](https://github.com/hime-ime/hime/wiki/How-to-build-rpm)
- * [建構 HIME 需要用到的軟體  
-   Software dependencies for building HIME] (https://github.com/hime-ime/hime/wiki/Software-dependencies-for-building-HIME)
+     * [建構 HIME 需要用到的軟體  
+       Software dependencies for building HIME] (https://github.com/hime-ime/hime/wiki/Software-dependencies-for-building-HIME)
  * [HIME 開發指南  
    HIME Development Guide](https://github.com/hime-ime/hime/wiki/Development-Guide) 
  * [使用者所貢獻的 Hime 圖示  
