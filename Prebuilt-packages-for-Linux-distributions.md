@@ -23,5 +23,3 @@
   * （現在應該無法使用 by Vdragon 2012.07.27）[fc16.0.9-20111229git27f986c0 i686 x86_64](http://koji.fedoraproject.org/koji/taskinfo?taskID=3610161)
  * Mageia official  
   * http://sophie.zarb.org/rpms/e8823a9dd33b2a2e21e5221922df10ba
- * Make your own deb easily, only one step: Just execute [distro/debian/gen-deb](https://github.com/hime-ime/hime/wiki/How-to-build-deb).
- * Make your own rpm easily, only one step: Just execute [distro/fedora/gen-rpm](https://github.com/hime-ime/hime/wiki/How-to-build-rpm).
