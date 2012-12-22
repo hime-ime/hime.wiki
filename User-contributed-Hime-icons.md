@@ -1,5 +1,7 @@
+# workaround to show following header #
+# 使用者所貢獻的 Hime 圖示 #
 有興趣投稿的人可在此頁投稿icon
-請標明授權條款(license)和著作權聲明(copyright)
+請標明授權條款(license)和著作權(copyright)聲明
 
 ***
 
