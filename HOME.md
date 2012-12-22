@@ -1,8 +1,8 @@
 # /* Workaround to make header below appear */ #
 # Hime wiki 首頁 #
- * 歡迎加入改進HIME wiki的行列！  
+ * 歡迎加入改進 HIME wiki 的行列！  
    Welcome to participate in improving HIME wiki!
- * 敬請使用中文、英文、日文撰寫 wiki 頁面。頁面標題請使用英文。  
+ * 敬請使用中文、英文、日文撰寫 wiki 頁面。**頁面標題請使用英文**（請參閱 [Issue #445](https://github.com/hime-ime/hime/issues/445)）。  
    Please use Chinese, English, or Japanese to write wiki pages.  English only for page title.
  * Hime wiki 採用 [Creative Commons 姓名標示 3.0 Unported (CC BY 3.0)](http://creativecommons.org/licenses/by/3.0/) 授權條款  
 Hime wiki uses [Creative Commons Attribution 3.0 Unported (CC BY 3.0)](http://creativecommons.org/licenses/by/3.0/) license
