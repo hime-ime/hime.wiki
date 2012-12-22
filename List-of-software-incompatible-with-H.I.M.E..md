@@ -1,4 +1,4 @@
-通常這些問題都是對方軟體沒有處理好鍵盤event的程式缺陷，敬請協助建檔(file)程式缺陷報告至upstream的bug tracker  
+通常這些問題都是對方軟體沒有處理好鍵盤event的程式缺陷，敬請協助建檔(file)軟體缺陷報告(bug report)至 upstream 的 bug tracker  
 至於對方會不會修…就不是我們能干涉的囉:D  
 
 * Code::Blocks (吃掉Ctrl-Space、Enter)  
