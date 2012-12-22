@@ -1,3 +1,5 @@
+# workaround to show following header #
+# 各個 GNU/Linux 散佈版預先建構好的軟體包以及自動建構軟體包的 script #
  * Gentoo, ebuild, thanks to [scsi](https://github.com/scsi) and [paar](https://github.com/paar)
   * https://github.com/microcai/gentoo-zh/tree/master/app-i18n/hime
   * Manual: http://code.google.com/p/gentoo-taiwan/wiki/GentooZhOverlay
