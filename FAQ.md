@@ -3,8 +3,6 @@
  * "HIME" 怎麼念？ | How to pronounce "HIME"?
    * HIME 在日語中是「姫」，公主的意思，發音為「ひめ」。中文沒有對應的音，英文發音看底下。
    * The Japanese word Hime, meaning "princess", is pronounced like this: pronounce Hi like the English word "he", then pronounce me like the English word "may" or the "Me" in "Merry Christmas".
- * 要怎麼編譯或安裝HIME？ | How to compile or install HIME?
-   * [各大發行版安裝包及編譯系統](https://github.com/hime-ime/hime/wiki/%E5%90%84%E5%80%8BLinux%E7%99%BC%E8%A1%8C%E7%89%88%E6%9C%AC%E9%A0%90%E5%85%88build%E5%A5%BD%E7%9A%84%E5%A5%97%E4%BB%B6%E4%BB%A5%E5%8F%8Aauto-build-scripts-%7C-Prebuild-packages-and-auto-build-scripts-for-each-of-linux-distributions) (Installing on various distributions)
  * 為什麼（詞音的）詞庫不會隨著HIME更新？
    * 目前輸入法的設計並不會更新存放於使用者家目錄的詞庫資料，未來的版本可能會改善，細節請見[issue #136](https://github.com/hime-ime/hime/issues/136)。
  * （目前適用於透過 Tetralet 的 APT 軟體來源(<http://debian.luna.com.tw>)安裝的 HIME 輸入法）為什麼鍵盤左側的 Shift 按鍵不能切換中英文模式了？
