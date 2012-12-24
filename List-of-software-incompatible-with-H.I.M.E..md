@@ -4,7 +4,8 @@
 至於對方會不會修…就不是我們能干涉的囉 :D  
 
 * Code::Blocks (吃掉Ctrl-Space、Enter)  
- * https://github.com/hime-ime/hime/issues/100
+ * [issue]Code::Blocks不能輸入中文哭哭 · Issue #100 · hime-ime/hime  
+   https://github.com/hime-ime/hime/issues/100
  * http://developer.berlios.de/bugs/?func=detailbug&bug_id=10115&group_id=5358
 * aMule (吃掉enter)  
  * https://github.com/hime-ime/hime/issues/248
