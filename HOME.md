@@ -33,7 +33,7 @@
      * [如何有效地報告錯誤](http://www.chiark.greenend.org.uk/~sgtatham/bugs-tw.html) | [如何有效地报告 Bug](http://www.chiark.greenend.org.uk/~sgtatham/bugs-cn.html) | [How to Report Bugs Effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
    * [已知跟 H.I.M.E. 有不相容問題的軟體清單  
      List of software incompatible with H.I.M.E.](https://github.com/hime-ime/hime/wiki/List-of-software-incompatible-with-H.I.M.E.)
-   * 嘗試使用 HIME 的來源分支 [GCIN 輸入法]看看問題有沒有解決
+   * 嘗試使用 HIME 的來源分支 [GCIN 輸入法](http://cle.linux.org.tw/trac) 看看問題有沒有解決
      * 如果 gcin 無此問題請建檔一份問題報告，我們可能可以直接將 gcin 的修正引入至 HIME 中
  * 貢獻 HIME 專案  
    Contribute to HIME project
