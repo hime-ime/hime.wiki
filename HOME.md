@@ -13,8 +13,12 @@
      * 授權條款的[正體中文翻譯](http://creativecommons.org/licenses/by/3.0/deed.zh_TW)（以原文為準，僅供參考）
  * 安裝 HIME  
    Install HIME
+   * 直接自 GNU/Linux 散佈版官方軟體來源安裝
+     * Ubuntu
+       * hime* 軟體包
    * [各個 GNU/Linux 散佈版預先建構好的軟體包  
      Prebuilt packages for each Linux distributions](https://github.com/hime-ime/hime/wiki/Prebuilt-packages-for-Linux-distributions)
+     * 為了避免無法預期的問題請先移除 GNU/Linux 散佈版官方軟體來源中的版本
    * 自 source code 自動建構 Hime 的軟體包
      * [如何建構 Debian 軟體包  
        How to build deb](https://github.com/hime-ime/hime/wiki/How-to-build-deb)
