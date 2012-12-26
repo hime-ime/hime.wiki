@@ -1,5 +1,5 @@
 # workaround to show following header #
-# 各個 GNU/Linux 散佈版預先建構好的軟體包以及自動建構軟體包的 script #
+# 各個 GNU/Linux 散佈版預先建構好的軟體包來源 #
  * Gentoo, ebuild, thanks to [scsi](https://github.com/scsi) and [paar](https://github.com/paar)
   * https://github.com/microcai/gentoo-zh/tree/master/app-i18n/hime
   * Manual: http://code.google.com/p/gentoo-taiwan/wiki/GentooZhOverlay
@@ -22,4 +22,4 @@
  * Fedora prebuild binary
   * （現在應該無法使用 by Vdragon 2012.07.27）[fc16.0.9-20111229git27f986c0 i686 x86_64](http://koji.fedoraproject.org/koji/taskinfo?taskID=3610161)
  * Mageia official  
-  * http://sophie.zarb.org/rpms/e8823a9dd33b2a2e21e5221922df10ba
+  * （查無此頁 by Vdragon 2012.12.27）http://sophie.zarb.org/rpms/e8823a9dd33b2a2e21e5221922df10ba
