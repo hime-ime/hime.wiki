@@ -1,6 +1,6 @@
 # workaround to show following header #
 # 建構 HIME 需要用到的軟體 #
-除了基本的編譯工具外，建構 HIME 需要以下軟體：  
+除了基本的軟體建構工具外，建構 HIME 需要以下軟體：  
 Besides basic building tools, some software dependencies are required to build HIME as follow:
 <table>
   <tr>
@@ -32,7 +32,7 @@ Besides basic building tools, some software dependencies are required to build H
   <tr>
     <td>Debian based (dpkg) (Debian, Ubuntu<sup>+</sup>, Linux Mint<sup>+</sup>, EasyPeasy)</td>
     <td>libxtst-dev<br />libgtk2.0-dev/libgtk-3-dev</td>
-    <td>libqt3-mt-dev /<br />libqt4-dev</td>
+    <td>libqt3-mt-dev/libqt4-dev</td>
     <td>libanthy-dev</td>
     <td>libchewing3-dev</td>
   </tr>
