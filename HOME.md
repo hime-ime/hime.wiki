@@ -4,11 +4,15 @@ Hime wiki 首頁
 * 歡迎加入改進 HIME wiki 的行列！  
   Welcome to participate in improving HIME wiki!
     * 敬請使用中文、英文、日文撰寫 wiki 頁面。  
-      Please use Chinese, English, or Japanese to write wiki pages.a
-    * **頁面標題請使用英文**（請參閱 [Issue #445](https://github.com/hime-ime/hime/issues/445)）。  
-      **English only for page title**(see [Issue #445](https://github.com/hime-ime/hime/issues/445)).
-    * 所有對頁面標題的修改請先建立 issue。  
-      All edits on page title require filing an issue first.  
+      Please use Chinese, English, or Japanese to write wiki pages.
+    * [Markdown 語法說明  
+      Markdown syntax documentation](http://daringfireball.net/projects/markdown/syntax)
+    * 為避免 wiki 條目連結失效（請參閱 [Issue #445](https://github.com/hime-ime/hime/issues/445)）  
+      To prevent wiki page link changes(see [Issue #445](https://github.com/hime-ime/hime/issues/445))
+        * **頁面標題請使用英文**  
+          **English only for page title**
+        * 所有對頁面標題的修改請先建立 issue。  
+          All edits on page title require filing an issue first.  
     * Hime wiki 採用 [Creative Commons 姓名標示 3.0 Unported (CC BY 3.0)](http://creativecommons.org/licenses/by/3.0/) 授權條款  
       Hime wiki uses [Creative Commons Attribution 3.0 Unported (CC BY 3.0)](http://creativecommons.org/licenses/by/3.0/) license
         * 授權條款的[正體中文翻譯](http://creativecommons.org/licenses/by/3.0/deed.zh_TW)（以原文為準，僅供參考）
