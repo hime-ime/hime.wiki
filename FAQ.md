@@ -5,7 +5,7 @@
     * The Japanese word Hime, meaning "princess", is pronounced like this: pronounce Hi like the English word "he", then pronounce me like the English word "may" or the "Me" in "Merry Christmas".
 * 為什麼（詞音的）詞庫不會隨著 HIME 更新？
     * 目前輸入法的設計並不會更新存放於使用者家目錄的詞庫資料，未來的版本可能會改善，細節請見[issue #136](https://github.com/hime-ime/hime/issues/136)。
-    * 使用者可透過「匯入系統詞庫」功能匯入系統中的詞庫
+    * 使用者可透過「匯入系統詞庫」功能匯入系統中的詞庫（commit 18e50fd 版本的設定步驟）
         1. 開啟「hime 輸入法設定」
         2. 至「雜項」分頁，點擊「詞庫選項」內的「匯入系統的詞庫」
 * （目前適用於透過 Tetralet 的 APT 軟體來源(<http://debian.luna.com.tw>)安裝的 HIME 輸入法）為什麼鍵盤左側的 Shift 按鍵不能切換中英文模式了？
