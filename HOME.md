@@ -19,7 +19,7 @@ Hime wiki 首頁
 * 安裝 HIME  
   Install HIME
     * 直接自 GNU/Linux 散佈版官方軟體來源安裝
-        * Debian 與　Ubuntu
+        * Debian 與 Ubuntu
             * hime 開頭的軟體包
     * [各個 GNU/Linux 散佈版預先建構好的軟體包  
       Prebuilt packages for each Linux distributions](https://github.com/hime-ime/hime/wiki/Prebuilt-packages-for-Linux-distributions)
