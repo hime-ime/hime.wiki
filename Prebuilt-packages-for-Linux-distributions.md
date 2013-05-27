@@ -6,7 +6,7 @@
  * Debian/Ubuntu apt, thanks to [Tetralet](https://github.com/Tetralet)
   * deb http://debian.luna.com.tw/debian ./
   * deb http://debian.luna.com.tw/ubuntu ./
- * Exherbo [Unofficial]
+ * Exherbo [Unofficial] (http://git.exherbo.org/summer/packages/inputmethods/hime/index.html)
   * cave resolve -x hime
  * Ubuntu [daily build ppa] (https://code.launchpad.net/~hime-team/+archive/hime), thanks to [Rex Tsai](https://launchpad.net/~chihchun) （目前(2012/11/05)暫時無法正常運作 by Vdragon）
   * apt-add-repository ppa:hime-team/hime
