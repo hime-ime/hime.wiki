@@ -1,5 +1,5 @@
-# /* Workaround to make header below appear */ #
-Hime wiki 首頁
+==============
+**Hime wiki 首頁**
 ==============
 * 歡迎加入改進 HIME wiki 的行列！  
   Welcome to participate in improving HIME wiki!
