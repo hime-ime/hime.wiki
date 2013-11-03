@@ -25,7 +25,7 @@ Build with modules (optional) :
    * libanthy-dev for 日本語入力システム Anthy  
    * libchewing3-dev for 新酷音輸入法
 
-## 建構 HIME <br />Build
+## 建構 HIME <br />Build HIME
 
 gen-deb 這個程式**必須**在 hime 原始碼根目錄下被執行。  
 gen-deb **MUST** be executed under hime directory.
@@ -35,6 +35,6 @@ gen-deb **MUST** be executed under hime directory.
 由程式產生的 DEB 軟體包現在應該會出現在 hime 原始碼根目錄的上一層目錄。  
 The generated DEB package should now locates at the parent directory of hime.
 
-## 安裝 HIME（需要以 root 身份執行）<br />Install( require superuser privilege )
+## 安裝 HIME（需要以 root 身份執行）<br />Install HIME( require superuser privilege )
 
     # dpkg -i ../hime-*.deb
