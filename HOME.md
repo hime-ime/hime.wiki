@@ -28,6 +28,8 @@
         * 為了避免無法預期的問題請先移除 GNU/Linux 散佈版官方軟體來源中的版本
     * 自 source code 自動建構 Hime 的軟體包  
       Automatically build Hime's software package from sourcecode
+        * 警告：手動建構並安裝不在 GNU/Linux 作業系統散佈版本的軟體來源的軟體或版本，GNU/Linux 作業系統散佈版本的軟體管理機制將**無法**追蹤該軟體的後續更新！請使用者定期主動注意軟體的較新版本！  
+          Warning:Build and install software NOT from Linux distribution's software source will made software management mechanism **NOT** able to track software's further updates!  Please manually checkout new versions of the software!
         * [如何建構 Debian 軟體包  
           How to build deb](https://github.com/hime-ime/hime/wiki/How-to-build-deb)
         * [如何建構 RPM 軟體包  
