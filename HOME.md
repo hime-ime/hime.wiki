@@ -26,7 +26,7 @@
       Prebuilt packages for each Linux distributions](https://github.com/hime-ime/hime/wiki/Prebuilt-packages-for-Linux-distributions)
         * 此為非官方所維護的軟體來源，版本可能會比 GNU/Linux 散佈版自己的軟體來源新，但請自行衡量可信度、安全性與維護程度再行使用
         * 為了避免無法預期的問題請先移除 GNU/Linux 散佈版官方軟體來源中的版本
-    * 自 source code 自動建構 Hime 的軟體包
+    * 自 source code 自動建構 Hime 的軟體包  
       Automatically build Hime's software package from sourcecode
         * [如何建構 Debian 軟體包  
           How to build deb](https://github.com/hime-ime/hime/wiki/How-to-build-deb)
