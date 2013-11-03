@@ -14,15 +14,15 @@ Build with Gtk 2 :
 
     # apt-get install libgtk2.0-dev
 
-**或** 使用 Gtk3 函式庫：  
-**or** Build with Gtk 3 :
+**或** 使用 Gtk3 函式庫（**注意**：如果有安裝 libgtk2.0-dev 軟體包的話預設會使用 Gtk2）：  
+**or** Build with Gtk 3(**NOTE**:if libgtk2.0-dev is installed HIME will use Gtk2 by default) :
 
     # apt-get install libgtk-3-dev
 
 某些模組需要（可選用）：  
 Build with modules (optional) :
 
-    # apt-get install libqt4-dev libqt3-mt-dev libanthy-dev libchewing3-dev
+    # apt-get install libqt4-dev libqt3-mt-dev libanthy-dev libchewing3-dev libappindicator-dev libappindicator3-dev
 
 * 注意：  
   Note:  
@@ -30,6 +30,9 @@ Build with modules (optional) :
    * libqt3-mt-dev for QT3 IM module  
    * libanthy-dev for 日本語入力システム Anthy  
    * libchewing3-dev for 新酷音輸入法
+   * libappindicator-dev for Unity tray support for Gtk2
+   * libappindicator3-dev for Unity tray support for Gtk3
+      * NOTE: If you installed this package but HIME's configure phase still prints Appindicator not activated means you've installed Gtk2 development package and you should install libappindicator-dev package by default.(see issue #475 for more information)
 
 ## 建構 HIME（注意：此步驟**不建議**以 root 身份執行）<br />Build HIME(Note: It is NOT recommended to use superuser privilege for this step)
 
