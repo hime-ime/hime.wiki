@@ -4,6 +4,8 @@
 Please download HIME sourcecode archive from Github site, extract it and made it accessible on further steps.
 
 ### 安裝建構 HIME 所需的東西（需要以 root 身份執行）<br />Install dependencies ( require superuser privilege )
+注意：所有以 $ 或 # 開頭的內容皆需在終端機(terminal)中執行，如需協助請上網搜尋相關資訊！  
+Note: All content prepended with '$' or '#' needed to be executed in a terminal, please search on internet for related information for help!
 
     # apt-get install build-essential debhelper libxtst-dev
 
