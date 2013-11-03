@@ -1,22 +1,22 @@
 ## 前期準備<br />Preparation
 ### 安裝建構 HIME 所需的東西（需要以 root 身份執行）<br />Install dependencies ( require superuser privilege )
 
-    $ apt-get install build-essential debhelper libxtst-dev
+    # apt-get install build-essential debhelper libxtst-dev
 
 使用 Gtk2 函式庫：  
 Build with Gtk 2 : 
 
-    $ apt-get install libgtk2.0-dev
+    # apt-get install libgtk2.0-dev
 
 **或** 使用 Gtk3 函式庫：  
 **or** Build with Gtk 3 :
 
-    $ apt-get install libgtk-3-dev
+    # apt-get install libgtk-3-dev
 
 某些模組需要（可選用）：  
 Build with modules (optional) :
 
-    $ apt-get install libqt4-dev libqt3-mt-dev libanthy-dev libchewing3-dev
+    # apt-get install libqt4-dev libqt3-mt-dev libanthy-dev libchewing3-dev
 
 * 注意：  
   Note:  
@@ -37,4 +37,4 @@ The generated DEB package should now locates at the parent directory of hime.
 
 ## 安裝 HIME（需要以 root 身份執行）<br />Install( require superuser privilege )
 
-    $ dpkg -i ../hime-*.deb
+    # dpkg -i ../hime-*.deb
