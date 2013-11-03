@@ -1,34 +1,40 @@
-## Preparation :
-### Install dependencies ( require superuser privilege )
+## 前期準備<br />Preparation
+### 安裝建構 HIME 所需的東西（需要以 root 身份執行）<br />Install dependencies ( require superuser privilege )
 
     $ apt-get install build-essential debhelper libxtst-dev
 
-Build with Gtk 2 :
+使用 Gtk2 函式庫：  
+Build with Gtk 2 : 
 
     $ apt-get install libgtk2.0-dev
 
-OR Build with Gtk 3 :
+**或** 使用 Gtk3 函式庫：  
+**or** Build with Gtk 3 :
 
     $ apt-get install libgtk-3-dev
 
+某些模組需要（可選用）：  
 Build with modules (optional) :
 
     $ apt-get install libqt4-dev libqt3-mt-dev libanthy-dev libchewing3-dev
 
-> Note:  
-> libqt4-dev for QT4 IM module  
-> libqt3-mt-dev for QT3 IM module  
-> libanthy-dev for 日本語入力システム Anthy  
-> libchewing3-dev for 新酷音輸入法
+* 注意：  
+  Note:  
+   * libqt4-dev for QT4 IM module  
+   * libqt3-mt-dev for QT3 IM module  
+   * libanthy-dev for 日本語入力システム Anthy  
+   * libchewing3-dev for 新酷音輸入法
 
-## Build :
+## 建構 HIME <br />Build
 
+gen-deb 這個程式**必須**在 hime 原始碼根目錄下被執行。  
 gen-deb **MUST** be executed under hime directory.
 
     $ sh distro/debian/gen-deb
 
-DEB package now locates at the parent directory.
+由程式產生的 DEB 軟體包現在應該會出現在 hime 原始碼根目錄的上一層目錄。  
+The generated DEB package should now locates at the parent directory of hime.
 
-## Install : ( require superuser privilege )
+## 安裝 HIME（需要以 root 身份執行）<br />Install( require superuser privilege )
 
     $ dpkg -i ../hime-*.deb
