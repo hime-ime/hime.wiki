@@ -1,4 +1,8 @@
 ## 前期準備<br />Preparation
+### 取得 HIME 的原始程式碼<br />Acquire HIME's sourcecode
+請至 HIME 的 GitHub 網站下載 HIME 的原始程式碼封存檔，將其解壓縮後留待後續步驟使用  
+Please download HIME sourcecode archive from Github site, extract it and made it accessible on further steps.
+
 ### 安裝建構 HIME 所需的東西（需要以 root 身份執行）<br />Install dependencies ( require superuser privilege )
 
     # apt-get install build-essential debhelper libxtst-dev
