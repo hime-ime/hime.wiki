@@ -1,4 +1,7 @@
 ## 前期準備<br />Preparation
+### 移除以任何其他方式安裝的 HIME 輸入法
+為了避免發生 HIME 開發者無法預期的問題，請先將先前無以此方式安裝的 HIME 輸入法移除。
+
 ### 取得 HIME 的原始程式碼<br />Acquire HIME's sourcecode
 請至 HIME 的 GitHub 網站下載 HIME 的原始程式碼封存檔，將其解壓縮後留待後續步驟使用  
 Please download HIME sourcecode archive from Github site, extract it and made it accessible on further steps.
