@@ -1,6 +1,6 @@
 ## 前期準備<br />Preparation
 ### 移除以任何其他方式安裝的 HIME 輸入法
-為了避免發生 HIME 開發者無法預期的問題，請先將先前無以此方式安裝的 HIME 輸入法移除。
+為了避免發生 HIME 開發者也無法預期的問題，請先將先前無以此方式安裝的 HIME 輸入法移除。
 
 ### 取得 HIME 的原始程式碼<br />Acquire HIME's sourcecode
 請至 HIME 的 GitHub 網站下載 HIME 的原始程式碼封存檔，將其解壓縮後留待後續步驟使用  
@@ -8,16 +8,16 @@ Please download HIME sourcecode archive from Github site, extract it and made it
 
 ### 安裝建構 HIME 所需的東西（需要以 root 身份執行）<br />Install dependencies ( require superuser privilege )
 注意：所有以 $ 或 # 開頭的內容皆需在終端機(terminal)中執行，如需協助請上網搜尋相關資訊！  
-Note: All content prepended with '$' or '#' needed to be executed in a terminal, please search on internet for related information for help!
+Note: All content prepended with '$' or '#' needed to be executed in a terminal, please search on net for related information for help!
 
     # apt-get install build-essential debhelper libxtst-dev
 
-使用 Gtk2 函式庫：  
+使用 Gtk2 函式庫來建構 HIME 的話：  
 Build with Gtk 2 : 
 
     # apt-get install libgtk2.0-dev
 
-**或** 使用 Gtk3 函式庫（**注意**：如果有安裝 libgtk2.0-dev 軟體包的話預設會使用 Gtk2）：  
+**或是** 使用 Gtk3 函式庫（**注意**：如果有安裝 libgtk2.0-dev 軟體包的話 HIME 預設會使用 Gtk2）：  
 **or** Build with Gtk 3(**NOTE**:if libgtk2.0-dev is installed HIME will use Gtk2 by default) :
 
     # apt-get install libgtk-3-dev
