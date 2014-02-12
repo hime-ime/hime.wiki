@@ -26,3 +26,6 @@
    * `yaourt hime-git`
  * Mageia official  
   * （查無此頁 by Vdragon 2012.12.27）http://sophie.zarb.org/rpms/e8823a9dd33b2a2e21e5221922df10ba
+ * Slackware
+   * Please install [libchewing](http://slackbuilds.org/repository/14.1/libraries/libchewing/?search=libchewing) first, thanks to [Guan-Zhong Huang](imprazaguy@gmail.com).
+   * Download [hime.tar.gz](http://slackbuilds.org/repository/14.1/system/hime/?search=hime) and install, thanks to [YuLin Wu](https://github.com/drm343)
