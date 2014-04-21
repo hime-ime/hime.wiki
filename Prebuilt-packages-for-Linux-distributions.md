@@ -8,7 +8,7 @@
   * deb http://debian.luna.com.tw/ubuntu ./
  * Exherbo [Unofficial] (http://git.exherbo.org/summer/packages/inputmethods/hime/index.html)
   * cave resolve -x hime
- * Ubuntu [daily build ppa] (https://code.launchpad.net/~hime-team/+archive/hime), thanks to [Rex Tsai](https://launchpad.net/~chihchun) （目前(2012/11/05)暫時無法正常運作 by Vdragon）
+ * Ubuntu [daily build ppa] (https://code.launchpad.net/~hime-team/+archive/hime), thanks to [Rex Tsai](https://launchpad.net/~chihchun) （目前(2012/11/05)暫時無法正常運作 by Vdragon）(版本過舊，請使用 ubuntu 內建版本，或是 http://debian.luna.com.tw/ 版本。)
   * apt-add-repository ppa:hime-team/hime
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu precise main
   * deb http://ppa.launchpad.net/hime-team/hime/ubuntu oneiric main
