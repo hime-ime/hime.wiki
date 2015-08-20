@@ -9,8 +9,8 @@ Besides fundamental building tools, some software dependencies are required to b
     <th>必要軟體套件<br />
         Compulsory software packages
     </th>
-    <th>QT3/4輸入法模組<sup>（選用，基於 Qt 的應用程式與 K 桌面環境(KDE)需要此模組）</sup><br />
-        QT3/4 IM module<sup>(optional, needed for applications based on Qt and K Desktop Environment(KDE))</sup>
+    <th>QT3/4/5 輸入法模組<sup>（選用，基於 Qt 的應用程式與 K 桌面環境(KDE)需要此模組）</sup><br />
+        QT3/4/5 IM module<sup>(optional, needed for applications based on Qt and K Desktop Environment(KDE))</sup>
     </th>
     <th>日本語（anthy 輸入法）輸入支援<sup>（選用）</sup><br />
         Japanese(Anthy input method) support<sup>(optional)</sup>
@@ -31,7 +31,7 @@ Besides fundamental building tools, some software dependencies are required to b
   <tr>
     <td>Debian based (dpkg) (Debian, Ubuntu<sup>+</sup>, Linux Mint<sup>+</sup>, EasyPeasy)</td>
     <td>libxtst-dev<br />libgtk2.0-dev/libgtk-3-dev</td>
-    <td>libqt3-mt-dev/libqt4-dev</td>
+    <td>libqt3-mt-dev/libqt4-dev/qtbase5-private-dev</td>
     <td>libanthy-dev</td>
     <td>libchewing3-dev</td>
   </tr>
