@@ -1,4 +1,3 @@
-# workaround to show following header #
 # 各個 GNU/Linux 散佈版預先建構好的軟體包來源 #
  * Gentoo, ebuild, thanks to [scsi](https://github.com/scsi) and [paar](https://github.com/paar)
   * https://github.com/microcai/gentoo-zh/tree/master/app-i18n/hime
