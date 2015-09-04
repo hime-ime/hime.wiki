@@ -1,4 +1,3 @@
-# workaround to show following header #
 # 跟 H.I.M.E. 有不相容問題的軟體清單 #
 通常這些問題都是對方軟體沒有處理好鍵盤事件所導致的軟體缺陷(bug)，敬請協助建檔(file)軟體缺陷報告(bug report)至對方軟體上游的軟體缺陷追蹤系統(bug tracker)  
 至於對方會不會修…就不是我們能干涉的囉 :D  
