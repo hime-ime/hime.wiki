@@ -23,3 +23,4 @@ The generated DEB package should now locates at the parent directory of hime.
 ## 安裝 HIME（需要以 root 身份執行）<br />Install HIME( require superuser privilege )
 
     # dpkg -i ../hime-*.deb
+    # apt-get -f install
