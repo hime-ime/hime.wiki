@@ -1,4 +1,4 @@
-**Hime wiki 首頁**
+Hime Wiki 首頁<br>Hime Wiki Homepage
 ==============
 * 歡迎加入改進 HIME wiki 的行列！  
   Welcome to participate in improving HIME wiki!
