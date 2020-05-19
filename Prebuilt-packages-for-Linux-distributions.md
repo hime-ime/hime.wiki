@@ -22,7 +22,7 @@
 	* （現在應該無法使用 by Vdragon 2012.07.27）[fc16.0.9-20111229git27f986c0 i686 x86_64](http://koji.fedoraproject.org/koji/taskinfo?taskID=3610161)
 * Archlinux
 	* please install `hime-git` in [AUR](https://aur.archlinux.org/packages/hime-git/), thanks to [@xatier](https://github.com/xatier)
-	* `yaourt hime-git`
+	* `yay hime-git`
 * Mageia official  
 	* （查無此頁 by Vdragon 2012.12.27）http://sophie.zarb.org/rpms/e8823a9dd33b2a2e21e5221922df10ba
 	* 根據不同的硬體到官方mirror mageia 5 x64 在此（2016/7/28 by Shelandy）
