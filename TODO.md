@@ -7,7 +7,7 @@
   * Fix compilation warning <- 漫漫長路…
 
 * Development
-  * Coding style
+  * Coding style <- 已套入clang-format
   * Documentation
   * Replace eggtrayicon with gtk_status_icon. <- 已取代。
   * 讓 hime 直接吃cin
