@@ -7,6 +7,7 @@
    * [Download tarball](https://github.com/hime-ime/hime/downloads)
  * Developer's Guide (Documents)
    * [Submit pull request for only latest commit](http://stackoverflow.com/questions/5256021/submitting-github-pull-request-for-only-latest-commit)
+   * ping @xatier on GitHub for PRs.
  * Setup a Development Environment
    * GTK+ 2.x (recommends, you may also use GTK+ 3.x only)
    * libXtst
@@ -17,7 +18,7 @@
  * How to Test HIME
    * Invoke Second HIME Instance for Testing Purpose
  * Debug
-   * [Run hime without installing](https://github.com/hime-ime/hime/blob/master/distro/dev-tools/scripts/test-hime): Just "./configure ; make ; distro/dev-tools/scripts/test-hime"
+   * [Run hime without installing](https://github.com/hime-ime/hime/blob/master/distro/dev-tools/scripts/test-hime): Just `./configure ; make ; distro/dev-tools/scripts/test-hime`
    * Debug Message
    * Log File
    * Debugging with GDB
