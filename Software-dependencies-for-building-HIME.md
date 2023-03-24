@@ -52,7 +52,8 @@ Besides fundamental building tools, some software dependencies are required to b
     <td>libchewing</td>
   </tr>
 </table>
-Key:  '<sup>+</sup>': For using AppIndicator (tray implementation currently for Unity Desktop Environment) in Ubuntu based distros, install libappindicator-dev (GTK+2) or libappindicator3-dev (GTK+3) package; **HIME USE GTK+2 VERSION BY DEFAULT IF libgtk2.0-dev PACKAGE IS INSTALLED, REFER TO ISSUE #475**.
+
+Key:  '<sup>+</sup>': For using AppIndicator (tray implementation currently for Unity Desktop Environment) in Ubuntu based distros, install libappindicator-dev (GTK+2) or libappindicator3-dev (GTK+3) package; **HIME USE GTK+2 VERSION BY DEFAULT IF libgtk2.0-dev PACKAGE IS INSTALLED, REFER TO ISSUE [#475](https://github.com/hime-ime/hime/issues/475)**.
 
 上述軟體包於建構 HIME 完成後即可安全移除以釋放磁碟空間（被其他軟體套件依賴例外）。  
 Software packages mentioned above can be safely remove after building HIME to free disk space(exception:depended by other software packages).
