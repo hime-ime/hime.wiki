@@ -20,33 +20,59 @@ Besides fundamental building tools, some software dependencies are required to b
     </th>
   </tr>
   <tr>
-    <td>Arch based (Pacman) (Arch Linux, Chakra)</td>
-    <td>libxtst<br />
-        gtk2/gtk3
+    <td>
+      Arch based (Pacman)<br>
+      Example:<br>
+      Arch Linux, Chakra
+    </td>
+    <td>
+      libxtst<br>
+      gtk2<br>
+      gtk3
     </td>
     <td>qt5-base</td>
     <td>anthy</td>
     <td>libchewing</td>
   </tr>
   <tr>
-    <td>Debian based (dpkg) (Debian, Ubuntu<sup>+</sup>, Linux Mint<sup>+</sup>, EasyPeasy)</td>
-    <td>libxtst-dev<br />libgtk2.0-dev/libgtk-3-dev</td>
+    <td>
+      Debian based (dpkg)<br>
+      Example:<br>
+      Debian, Ubuntu<sup>+</sup>, Linux Mint<sup>+</sup>, EasyPeasy
+    </td>
+    <td>
+      libxtst-dev<br>
+      libgtk2.0-dev<br>
+      libgtk-3-dev
+    </td>
     <td>qtbase5-private-dev</td>
     <td>libanthy-dev</td>
     <td>libchewing3-dev</td>
   </tr>
   <tr>
-    <td>Red Hat based (RPM) (RedHat, Fedora, openSUSE)</td>
-    <td>libXtst-devel<br />
-        gtk2-devel/gtk3-devel
+    <td>
+      Red Hat based (RPM)<br>
+      Example:<br>
+      RedHat, Fedora, openSUSE
+    </td>
+    <td>
+      libXtst-devel<br>
+      gtk2-devel<br>
+      gtk3-devel
     </td>
     <td>qt3-devel/qt-devel</td>
     <td>anthy-devel</td>
     <td>libchewing-devel</td>
   </tr>
   <tr>
-    <td>Gentoo based (Portage) (Gentoo)</td>
-    <td>libXtst<br />gtk+</td>
+    <td>
+      Gentoo based (Portage)<br>
+      Example:<br>
+      Gentoo</td>
+    <td>
+      libXtst<br>
+      gtk+
+    </td>
     <td>(Unknown)</td>
     <td>anthy</td>
     <td>libchewing</td>
