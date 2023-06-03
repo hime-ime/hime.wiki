@@ -36,4 +36,4 @@
 * Ubuntu 12.04 Unity 3D 搜索列 （H.I.M.E.無法獲得key event）
  * https://github.com/hime-ime/hime/issues/336
  * https://bugs.launchpad.net/ubuntu/+source/unity/+bug/973808
-* Telegram Desktop v4.8.0 (應用程式無法啟動) [issue 770](https://github.com/hime-ime/hime/issues/770) 感謝 mingtsay 的回報
+* <del>Telegram Desktop v4.8.0-v4.8.2 (應用程式無法啟動)</del> [issue 770](https://github.com/hime-ime/hime/issues/770) 感謝 mingtsay 的回報 (fixed in v4.8.3)
